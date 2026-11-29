@@ -1,0 +1,27 @@
+name: Check Instagram connection
+
+# Run from the Actions tab after adding secrets. Posts nothing.
+
+on:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Who am I, and how much posting quota is left?
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: |
+          set -e
+          V=v25.0
+          test -n "$IG_USER_ID" || { echo "IG_USER_ID secret is missing"; exit 1; }
+          test -n "$IG_ACCESS_TOKEN" || { echo "IG_ACCESS_TOKEN secret is missing"; exit 1; }
+          echo "Account:"
+          curl -sf -H "Authorization: Bearer $IG_ACCESS_TOKEN" \
+            "https://graph.facebook.com/$V/$IG_USER_ID?fields=username,name,media_count" || { echo "Token or IG_USER_ID is wrong"; exit 1; }
+          echo; echo "Publishing quota (last 24h):"
+          curl -sf -H "Authorization: Bearer $IG_ACCESS_TOKEN" \
+            "https://graph.facebook.com/$V/$IG_USER_ID/content_publishing_limit?fields=quota_usage,config"
+          echo

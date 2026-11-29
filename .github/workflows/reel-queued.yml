@@ -1,0 +1,55 @@
+name: Reel queued
+
+# Runs when a new reel is pushed into queue/<id>/.
+# POST_MODE=auto  -> publishes straight to Instagram.
+# otherwise       -> opens a "Post reel <id>?" issue; reply /post or /skip.
+
+on:
+  push:
+    branches: [main]
+    paths: ["queue/**/reel.mp4", "queue/**/caption.txt"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: reel-poster
+  cancel-in-progress: false
+
+jobs:
+  queued:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Ensure approval label exists
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh label create reel-approval --color FBCA04 --description "Reel waiting for /post or /skip" 2>/dev/null || true
+
+      - name: Post or ask for approval
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          POST_MODE: ${{ vars.POST_MODE }}
+          AI_LABEL: ${{ vars.AI_LABEL }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/reel.mjs queued
+
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "reel-poster"
+          git config user.email "reel-poster@users.noreply.github.com"
+          git add queue/*/state.json 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "reel state [skip ci]"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 3; done
+          exit 1
