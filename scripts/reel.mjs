@@ -90,29 +90,48 @@ async function graph(method, pathname, params = {}) {
   return body;
 }
 
+// Public URL of a file committed to this repo (works when the repo is public).
+function publicVideoUrl(videoPath) {
+  if (env("VIDEO_URL_FALLBACK", "true").toLowerCase() !== "true" || !CFG.repo) return "";
+  const ref = env("GITHUB_SHA", env("GITHUB_REF_NAME", "main"));
+  const rel = path.relative(process.cwd(), videoPath).split(path.sep).join("/");
+  if (rel.startsWith("..")) return "";
+  return `https://raw.githubusercontent.com/${CFG.repo}/${ref}/${rel}`;
+}
+
 async function publishReel(videoPath, caption) {
   if (!CFG.igUserId || !CFG.token) throw new Error("IG_USER_ID and IG_ACCESS_TOKEN secrets must be set.");
   const bytes = fs.readFileSync(videoPath);
   if (bytes.length === 0) throw new Error("reel.mp4 is empty.");
   if (bytes.length > 300 * 1024 * 1024) throw new Error("reel.mp4 is over 300 MB.");
 
-  // 1. container (resumable upload: we send the bytes, no public URL needed)
-  const params = { media_type: "REELS", upload_type: "resumable", share_to_feed: CFG.shareToFeed };
-  if (caption) params.caption = caption.slice(0, 2200);
-  if (CFG.aiLabel) params.is_ai_generated = true;
-  const container = await graph("POST", `${CFG.igUserId}/media`, params);
-  log("container", container.id);
+  const base = { media_type: "REELS", share_to_feed: CFG.shareToFeed };
+  if (caption) base.caption = caption.slice(0, 2200);
+  if (CFG.aiLabel) base.is_ai_generated = true;
 
-  // 2. upload the video bytes
-  const uploadUrl = container.uri || `${CFG.uploadHost}/ig-api-upload/${CFG.graphVersion}/${container.id}`;
-  const up = await fetch(uploadUrl, {
-    method: "POST",
-    headers: { Authorization: `OAuth ${CFG.token}`, offset: "0", file_size: String(bytes.length) },
-    body: bytes,
-  });
-  const upText = await up.text();
-  if (!up.ok) throw new Error(`Video upload failed (${up.status}): ${upText}`);
-  log("uploaded", bytes.length, "bytes");
+  // 1+2. resumable upload: create a container, then send the bytes (no public URL needed).
+  // Meta only allows this for apps set up with Facebook Login for Business, so if the
+  // byte upload is refused, fall back to letting Instagram fetch the committed file.
+  let container;
+  try {
+    container = await graph("POST", `${CFG.igUserId}/media`, { ...base, upload_type: "resumable" });
+    log("container", container.id);
+    const uploadUrl = container.uri || `${CFG.uploadHost}/ig-api-upload/${CFG.graphVersion}/${container.id}`;
+    const up = await fetch(uploadUrl, {
+      method: "POST",
+      headers: { Authorization: `OAuth ${CFG.token}`, offset: "0", file_size: String(bytes.length) },
+      body: bytes,
+    });
+    const upText = await up.text();
+    if (!up.ok) throw new Error(`Video upload failed (${up.status}): ${upText}`);
+    log("uploaded", bytes.length, "bytes");
+  } catch (e) {
+    const url = publicVideoUrl(videoPath);
+    if (!url) throw e;
+    log("resumable upload failed, falling back to video_url:", e.message);
+    container = await graph("POST", `${CFG.igUserId}/media`, { ...base, video_url: url });
+    log("container (video_url)", container.id);
+  }
 
   // 3. wait for Instagram to process it
   const deadline = Date.now() + CFG.pollMaxMinutes * 60_000;
