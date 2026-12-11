@@ -1,6 +1,8 @@
 {
-  "status": "failed",
+  "status": "posted",
   "issue": 2,
-  "updated_at": "2026-12-11T12:43:08.337Z",
-  "error": "Video upload failed (400): {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+  "updated_at": "2026-12-11T12:46:25.577Z",
+  "error": "Video upload failed (400): {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "media_id": "17914914444597578",
+  "permalink": "https://www.instagram.com/reel/DgzwpHlM_8Q/"
 }
