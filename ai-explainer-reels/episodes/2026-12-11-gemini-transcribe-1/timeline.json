@@ -1,0 +1,2310 @@
+{
+  "episode": "2026-12-11-gemini-transcribe-1",
+  "audio": "2026-12-11-gemini-transcribe-1.mp3",
+  "audioDuration": 99.024,
+  "lines": [
+    {
+      "text": "Google ne two naye speech-to-text models launch kiye hain.",
+      "sceneType": "title",
+      "props": {
+        "act": 1,
+        "title": "NAYA LAUNCH",
+        "chips": [
+          "Transcribe 1",
+          "Transcribe Live 1"
+        ],
+        "badge": "Google",
+        "src": "google-blog"
+      },
+      "start": 0,
+      "end": 3.8490600593279,
+      "words": [
+        {
+          "text": "Google",
+          "start": 0,
+          "end": 0.29608154302522305
+        },
+        {
+          "text": "ne",
+          "start": 0.37010192878152887,
+          "end": 0.5921630860504461
+        },
+        {
+          "text": "two",
+          "start": 0.7402038575630577,
+          "end": 0.8882446290756691
+        },
+        {
+          "text": "naye",
+          "start": 0.962265014831975,
+          "end": 1.1843261721008922
+        },
+        {
+          "text": "speech-to-text",
+          "start": 1.3323669436135037,
+          "end": 2.146591186932867
+        },
+        {
+          "text": "models",
+          "start": 2.220611572689173,
+          "end": 2.5907135014707015
+        },
+        {
+          "text": "launch",
+          "start": 2.6647338872270074,
+          "end": 2.960815430252231
+        },
+        {
+          "text": "kiye",
+          "start": 3.071846008886689,
+          "end": 3.182876587521148
+        },
+        {
+          "text": "hain.",
+          "start": 3.219886780399301,
+          "end": 3.775039673571594
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Google ne two naye speech-to-text",
+          "start": 0,
+          "end": 2.146591186932867
+        },
+        {
+          "text": "models launch kiye hain.",
+          "start": 2.220611572689173,
+          "end": 3.775039673571594
+        }
+      ]
+    },
+    {
+      "text": "Ye naya kya hai?",
+      "sceneType": "bubble",
+      "props": {
+        "act": 1,
+        "title": "GEMINI TRANSCRIBE",
+        "label": "SPEECH TO TEXT",
+        "body": "Awaaz andar, text bahar.",
+        "tag": "YE NAYA KYA HAI?"
+      },
+      "start": 3.8490600593279,
+      "end": 5.107406617185098,
+      "words": [
+        {
+          "text": "Ye",
+          "start": 3.8490600593279,
+          "end": 3.9230804450842056
+        },
+        {
+          "text": "naya",
+          "start": 3.9971008308405116,
+          "end": 4.219161988109429
+        },
+        {
+          "text": "kya",
+          "start": 4.293182373865734,
+          "end": 4.441223145378346
+        },
+        {
+          "text": "hai?",
+          "start": 4.515243531134652,
+          "end": 4.848335267038028
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Ye naya kya hai?",
+          "start": 3.8490600593279,
+          "end": 4.848335267038028
+        }
+      ]
+    },
+    {
+      "text": "Socho tum kisi food app ka support chalate ho.",
+      "sceneType": "character",
+      "props": {
+        "act": 1,
+        "title": "TUMHARA SUPPORT",
+        "who": "a",
+        "hold": "headset"
+      },
+      "start": 5.107406617185098,
+      "end": 8.290283204706247,
+      "words": [
+        {
+          "text": "Socho",
+          "start": 5.107406617185098,
+          "end": 5.477508545966627
+        },
+        {
+          "text": "tum",
+          "start": 5.77359008899185,
+          "end": 5.847610474748156
+        },
+        {
+          "text": "kisi",
+          "start": 5.921630860504462,
+          "end": 6.217712403529684
+        },
+        {
+          "text": "food",
+          "start": 6.328742982164143,
+          "end": 6.439773560798602
+        },
+        {
+          "text": "app",
+          "start": 6.513793946554907,
+          "end": 6.661834718067519
+        },
+        {
+          "text": "ka",
+          "start": 6.735855103823825,
+          "end": 6.809875489580131
+        },
+        {
+          "text": "support",
+          "start": 6.883895875336437,
+          "end": 7.179977418361659
+        },
+        {
+          "text": "chalate",
+          "start": 7.253997804117965,
+          "end": 7.550079347143188
+        },
+        {
+          "text": "ho.",
+          "start": 7.624099732899494,
+          "end": 8.06822204743733
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Socho tum kisi food app",
+          "start": 5.107406617185098,
+          "end": 6.661834718067519
+        },
+        {
+          "text": "ka support chalate ho.",
+          "start": 6.735855103823825,
+          "end": 8.06822204743733
+        }
+      ]
+    },
+    {
+      "text": "Customer call karta hai.",
+      "sceneType": "phone",
+      "props": {
+        "act": 1,
+        "title": "EK CALL",
+        "app": "Support call",
+        "line": "Incoming call",
+        "button": "Answer"
+      },
+      "start": 8.290283204706247,
+      "end": 9.733680726954208,
+      "words": [
+        {
+          "text": "Customer",
+          "start": 8.290283204706247,
+          "end": 8.512344361975163
+        },
+        {
+          "text": "call",
+          "start": 8.586364747731468,
+          "end": 8.808425905000385
+        },
+        {
+          "text": "karta",
+          "start": 8.84543609787854,
+          "end": 9.10450744802561
+        },
+        {
+          "text": "hai.",
+          "start": 9.178527833781915,
+          "end": 9.696670534076056
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Customer call karta hai.",
+          "start": 8.290283204706247,
+          "end": 9.696670534076056
+        }
+      ]
+    },
+    {
+      "text": "Mera order A B seven seven three one abhi tak nahi aaya.",
+      "sceneType": "bubble",
+      "props": {
+        "act": 1,
+        "title": "EK HI CALL",
+        "label": "CUSTOMER",
+        "body": "Order AB-7731 abhi tak nahi aaya.",
+        "dot": true,
+        "src": "example"
+      },
+      "start": 9.733680726954208,
+      "end": 13.693771364916568,
+      "words": [
+        {
+          "text": "Mera",
+          "start": 9.733680726954208,
+          "end": 9.918731691344973
+        },
+        {
+          "text": "order",
+          "start": 9.99275207710128,
+          "end": 10.288833620126502
+        },
+        {
+          "text": "A",
+          "start": 10.510894777395418,
+          "end": 10.65893554890803
+        },
+        {
+          "text": "B",
+          "start": 10.806976320420642,
+          "end": 11.02903747768956
+        },
+        {
+          "text": "seven",
+          "start": 11.103057863445866,
+          "end": 11.325119020714782
+        },
+        {
+          "text": "seven",
+          "start": 11.473159792227394,
+          "end": 11.621200563740006
+        },
+        {
+          "text": "three",
+          "start": 11.732231142374463,
+          "end": 11.843261721008924
+        },
+        {
+          "text": "one",
+          "start": 11.91728210676523,
+          "end": 12.06532287827784
+        },
+        {
+          "text": "abhi",
+          "start": 12.287384035546756,
+          "end": 12.509445192815674
+        },
+        {
+          "text": "tak",
+          "start": 12.546455385693827,
+          "end": 12.657485964328286
+        },
+        {
+          "text": "nahi",
+          "start": 12.731506350084592,
+          "end": 12.95356750735351
+        },
+        {
+          "text": "aaya.",
+          "start": 13.027587893109814,
+          "end": 13.619750979160262
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Mera order A B seven",
+          "start": 9.733680726954208,
+          "end": 11.325119020714782
+        },
+        {
+          "text": "seven three one abhi tak",
+          "start": 11.473159792227394,
+          "end": 12.657485964328286
+        },
+        {
+          "text": "nahi aaya.",
+          "start": 12.731506350084592,
+          "end": 13.619750979160262
+        }
+      ]
+    },
+    {
+      "text": "Ye poori call tumhe text mein chahiye.",
+      "sceneType": "summary",
+      "props": {
+        "act": 1,
+        "title": "TEXT CHAHIYE",
+        "heading": "CALL NOTES",
+        "items": [
+          "Kisne kya bola",
+          "Kab bola",
+          "Order ID sahi"
+        ]
+      },
+      "start": 13.693771364916568,
+      "end": 16.099433901996502,
+      "words": [
+        {
+          "text": "Ye",
+          "start": 13.693771364916568,
+          "end": 13.84181213642918
+        },
+        {
+          "text": "poori",
+          "start": 13.915832522185484,
+          "end": 14.1378936794544
+        },
+        {
+          "text": "call",
+          "start": 14.285934450967012,
+          "end": 14.50799560823593
+        },
+        {
+          "text": "tumhe",
+          "start": 14.582015993992236,
+          "end": 14.878097537017457
+        },
+        {
+          "text": "text",
+          "start": 14.989128115651917,
+          "end": 15.100158694286376
+        },
+        {
+          "text": "mein",
+          "start": 15.17417908004268,
+          "end": 15.248199465798988
+        },
+        {
+          "text": "chahiye.",
+          "start": 15.322219851555293,
+          "end": 16.062423709118352
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Ye poori call tumhe text",
+          "start": 13.693771364916568,
+          "end": 15.100158694286376
+        },
+        {
+          "text": "mein chahiye.",
+          "start": 15.17417908004268,
+          "end": 16.062423709118352
+        }
+      ]
+    },
+    {
+      "text": "Aur order ID jaise letters aur numbers,",
+      "sceneType": "json",
+      "props": {
+        "act": 1,
+        "title": "LETTERS + NUMBERS",
+        "label": "TRANSCRIPT",
+        "lines": [
+          {
+            "k": "order_id",
+            "v": "\"AB-7731\"",
+            "hl": true
+          }
+        ]
+      },
+      "start": 16.099433901996502,
+      "end": 18.690147403467204,
+      "words": [
+        {
+          "text": "Aur",
+          "start": 16.099433901996502,
+          "end": 16.28448486638727
+        },
+        {
+          "text": "order",
+          "start": 16.358505252143573,
+          "end": 16.580566409412494
+        },
+        {
+          "text": "ID",
+          "start": 16.654586795168797,
+          "end": 16.876647952437715
+        },
+        {
+          "text": "jaise",
+          "start": 16.913658145315868,
+          "end": 17.172729495462935
+        },
+        {
+          "text": "letters",
+          "start": 17.246749881219245,
+          "end": 17.69087219575708
+        },
+        {
+          "text": "aur",
+          "start": 17.72788238863523,
+          "end": 17.764892581513383
+        },
+        {
+          "text": "numbers,",
+          "start": 17.838912967269692,
+          "end": 18.505096439076443
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Aur order ID jaise letters",
+          "start": 16.099433901996502,
+          "end": 17.69087219575708
+        },
+        {
+          "text": "aur numbers,",
+          "start": 17.72788238863523,
+          "end": 18.505096439076443
+        }
+      ]
+    },
+    {
+      "text": "machine ke liye sabse mushkil hote hain.",
+      "sceneType": "mcq",
+      "props": {
+        "act": 1,
+        "title": "SAHI SUNA?",
+        "question": "Order ID kya tha?",
+        "options": [
+          "AB-7731",
+          "AV-7713",
+          "A B 7 7 3 1"
+        ],
+        "checked": -1
+      },
+      "start": 18.690147403467204,
+      "end": 21.095809940547145,
+      "words": [
+        {
+          "text": "machine",
+          "start": 18.690147403467204,
+          "end": 18.87519836785797
+        },
+        {
+          "text": "ke",
+          "start": 18.949218753614275,
+          "end": 19.02323913937058
+        },
+        {
+          "text": "liye",
+          "start": 19.097259525126887,
+          "end": 19.319320682395805
+        },
+        {
+          "text": "sabse",
+          "start": 19.39334106815211,
+          "end": 19.763442996933637
+        },
+        {
+          "text": "mushkil",
+          "start": 19.812481502497192,
+          "end": 20.05952453995886
+        },
+        {
+          "text": "hote",
+          "start": 20.13354492571517,
+          "end": 20.355606082984085
+        },
+        {
+          "text": "hain.",
+          "start": 20.40464458854764,
+          "end": 21.021789554790836
+        }
+      ],
+      "chunks": [
+        {
+          "text": "machine ke liye sabse mushkil",
+          "start": 18.690147403467204,
+          "end": 20.05952453995886
+        },
+        {
+          "text": "hote hain.",
+          "start": 20.13354492571517,
+          "end": 21.021789554790836
+        }
+      ]
+    },
+    {
+      "text": "Yahan aate hain Google ke two models.",
+      "sceneType": "specialists",
+      "props": {
+        "act": 2,
+        "title": "DO SPECIALISTS",
+        "cards": [
+          {
+            "name": "Live 1",
+            "who": "a",
+            "color": "purple"
+          },
+          {
+            "name": "Transcribe 1",
+            "who": "b",
+            "color": "green"
+          }
+        ],
+        "src": "google-blog"
+      },
+      "start": 21.095809940547145,
+      "end": 23.64951324913969,
+      "words": [
+        {
+          "text": "Yahan",
+          "start": 21.095809940547145,
+          "end": 21.31787109781606
+        },
+        {
+          "text": "aate",
+          "start": 21.354881290694212,
+          "end": 21.613952640841283
+        },
+        {
+          "text": "hain",
+          "start": 21.66299114640484,
+          "end": 21.761993412353895
+        },
+        {
+          "text": "Google",
+          "start": 21.910034183866507,
+          "end": 22.20611572689173
+        },
+        {
+          "text": "ke",
+          "start": 22.280136112648034,
+          "end": 22.50219726991695
+        },
+        {
+          "text": "two",
+          "start": 22.576217655673258,
+          "end": 22.650238041429564
+        },
+        {
+          "text": "models.",
+          "start": 22.72425842718587,
+          "end": 23.538482670505235
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Yahan aate hain Google ke",
+          "start": 21.095809940547145,
+          "end": 22.50219726991695
+        },
+        {
+          "text": "two models.",
+          "start": 22.576217655673258,
+          "end": 23.538482670505235
+        }
+      ]
+    },
+    {
+      "text": "First model hai Gemini Transcribe Live One.",
+      "sceneType": "title",
+      "props": {
+        "act": 2,
+        "title": "TRANSCRIBE LIVE 1",
+        "chips": [
+          "Live 1"
+        ],
+        "accent": "purple",
+        "src": "google-blog"
+      },
+      "start": 23.64951324913969,
+      "end": 26.721359258026382,
+      "words": [
+        {
+          "text": "First",
+          "start": 23.64951324913969,
+          "end": 23.76054382777415
+        },
+        {
+          "text": "model",
+          "start": 23.83456421353046,
+          "end": 24.13064575655568
+        },
+        {
+          "text": "hai",
+          "start": 24.204666142311986,
+          "end": 24.27868652806829
+        },
+        {
+          "text": "Gemini",
+          "start": 24.50074768533721,
+          "end": 24.870849614118736
+        },
+        {
+          "text": "Transcribe",
+          "start": 24.944869999875046,
+          "end": 25.53703308592549
+        },
+        {
+          "text": "Live",
+          "start": 25.611053471681796,
+          "end": 25.90713501470702
+        },
+        {
+          "text": "One.",
+          "start": 25.981155400463322,
+          "end": 26.647338872270076
+        }
+      ],
+      "chunks": [
+        {
+          "text": "First model hai Gemini Transcribe",
+          "start": 23.64951324913969,
+          "end": 25.53703308592549
+        },
+        {
+          "text": "Live One.",
+          "start": 25.611053471681796,
+          "end": 26.647338872270076
+        }
+      ]
+    },
+    {
+      "text": "Ye live commentator hai, call chalte-chalte likhta hai.",
+      "sceneType": "character",
+      "props": {
+        "act": 2,
+        "title": "LIVE COMMENTATOR",
+        "who": "a",
+        "hold": "notepad",
+        "accent": "purple"
+      },
+      "start": 26.721359258026382,
+      "end": 30.42237854584167,
+      "words": [
+        {
+          "text": "Ye",
+          "start": 26.721359258026382,
+          "end": 26.869400029538994
+        },
+        {
+          "text": "live",
+          "start": 26.9434204152953,
+          "end": 27.165481572564214
+        },
+        {
+          "text": "commentator",
+          "start": 27.239501958320524,
+          "end": 27.757644658614662
+        },
+        {
+          "text": "hai,",
+          "start": 27.83166504437097,
+          "end": 28.2757873589088
+        },
+        {
+          "text": "call",
+          "start": 28.34980774466511,
+          "end": 28.571868901934025
+        },
+        {
+          "text": "chalte-chalte",
+          "start": 28.719909673446637,
+          "end": 29.312072759497084
+        },
+        {
+          "text": "likhta",
+          "start": 29.460113531009696,
+          "end": 29.756195074034913
+        },
+        {
+          "text": "hai.",
+          "start": 29.830215459791226,
+          "end": 30.34835816008536
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Ye live commentator hai,",
+          "start": 26.721359258026382,
+          "end": 28.2757873589088
+        },
+        {
+          "text": "call chalte-chalte likhta hai.",
+          "start": 28.34980774466511,
+          "end": 30.34835816008536
+        }
+      ]
+    },
+    {
+      "text": "Phone line ki halki awaaz bhi samajhta hai.",
+      "sceneType": "stat",
+      "props": {
+        "act": 2,
+        "title": "PHONE CALL AUDIO",
+        "kicker": "TELEPHONY AUDIO",
+        "value": "8 kHz",
+        "sub": "phone line quality",
+        "source": "Google blog"
+      },
+      "start": 30.42237854584167,
+      "end": 33.01309204731237,
+      "words": [
+        {
+          "text": "Phone",
+          "start": 30.42237854584167,
+          "end": 30.644439703110585
+        },
+        {
+          "text": "line",
+          "start": 30.681449895988738,
+          "end": 30.866500860379503
+        },
+        {
+          "text": "ki",
+          "start": 30.94052124613581,
+          "end": 31.088562017648425
+        },
+        {
+          "text": "halki",
+          "start": 31.162582403404727,
+          "end": 31.45866394642995
+        },
+        {
+          "text": "awaaz",
+          "start": 31.532684332186253,
+          "end": 31.86577606808963
+        },
+        {
+          "text": "bhi",
+          "start": 31.88428116452871,
+          "end": 31.976806646724093
+        },
+        {
+          "text": "samajhta",
+          "start": 32.01381683960224,
+          "end": 32.38391876838377
+        },
+        {
+          "text": "hai.",
+          "start": 32.42092896126192,
+          "end": 32.93907166155607
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Phone line ki halki awaaz",
+          "start": 30.42237854584167,
+          "end": 31.86577606808963
+        },
+        {
+          "text": "bhi samajhta hai.",
+          "start": 31.88428116452871,
+          "end": 32.93907166155607
+        }
+      ]
+    },
+    {
+      "text": "Google kehta hai ye shor mein choti replies,",
+      "sceneType": "bubble",
+      "props": {
+        "act": 2,
+        "title": "GOOGLE KA DAAWA",
+        "label": "NOISY CALL",
+        "body": "Haan... ji... AB-7731",
+        "dot": true,
+        "tag": "COMPANY CLAIM"
+      },
+      "start": 33.01309204731237,
+      "end": 35.9739074775646,
+      "words": [
+        {
+          "text": "Google",
+          "start": 33.01309204731237,
+          "end": 33.23515320458129
+        },
+        {
+          "text": "kehta",
+          "start": 33.30917359033759,
+          "end": 33.56824494048467
+        },
+        {
+          "text": "hai",
+          "start": 33.60525513336282,
+          "end": 33.67927551911912
+        },
+        {
+          "text": "ye",
+          "start": 34.04937744790065,
+          "end": 34.197418219413265
+        },
+        {
+          "text": "shor",
+          "start": 34.27143860516957,
+          "end": 34.49349976243849
+        },
+        {
+          "text": "mein",
+          "start": 34.567520148194795,
+          "end": 34.86360169122002
+        },
+        {
+          "text": "choti",
+          "start": 34.93762207697632,
+          "end": 35.2586855001943
+        },
+        {
+          "text": "replies,",
+          "start": 35.30772400575785,
+          "end": 35.899887091808296
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Google kehta hai ye shor",
+          "start": 33.01309204731237,
+          "end": 34.49349976243849
+        },
+        {
+          "text": "mein choti replies,",
+          "start": 34.567520148194795,
+          "end": 35.899887091808296
+        }
+      ]
+    },
+    {
+      "text": "aur letters-numbers pehle se behtar pakadta hai.",
+      "sceneType": "mcq",
+      "props": {
+        "act": 2,
+        "title": "OPTION PE TICK",
+        "question": "Order ID kya tha?",
+        "options": [
+          "AB-7731",
+          "AV-7713",
+          "A B 7 7 3 1"
+        ],
+        "checked": 0,
+        "accent": "purple"
+      },
+      "start": 35.9739074775646,
+      "end": 39.15678406508575,
+      "words": [
+        {
+          "text": "aur",
+          "start": 35.9739074775646,
+          "end": 36.084938056199064
+        },
+        {
+          "text": "letters-numbers",
+          "start": 36.121948249077214,
+          "end": 37.084213263909184
+        },
+        {
+          "text": "pehle",
+          "start": 37.12122345678734,
+          "end": 37.38029480693441
+        },
+        {
+          "text": "se",
+          "start": 37.454315192690714,
+          "end": 37.67637634995963
+        },
+        {
+          "text": "behtar",
+          "start": 37.71338654283779,
+          "end": 38.04647827874116
+        },
+        {
+          "text": "pakadta",
+          "start": 38.08348847161931,
+          "end": 38.44156208771545
+        },
+        {
+          "text": "hai.",
+          "start": 38.46561871308624,
+          "end": 39.082763679329446
+        }
+      ],
+      "chunks": [
+        {
+          "text": "aur letters-numbers pehle se behtar",
+          "start": 35.9739074775646,
+          "end": 38.04647827874116
+        },
+        {
+          "text": "pakadta hai.",
+          "start": 38.08348847161931,
+          "end": 39.082763679329446
+        }
+      ]
+    },
+    {
+      "text": "Second model hai Gemini Transcribe One.",
+      "sceneType": "title",
+      "props": {
+        "act": 2,
+        "title": "TRANSCRIBE 1",
+        "chips": [
+          "Transcribe 1"
+        ],
+        "accent": "green",
+        "src": "google-blog"
+      },
+      "start": 39.15678406508575,
+      "end": 41.96955872382537,
+      "words": [
+        {
+          "text": "Second",
+          "start": 39.15678406508575,
+          "end": 39.452865608110976
+        },
+        {
+          "text": "model",
+          "start": 39.489875800989125,
+          "end": 39.7489471511362
+        },
+        {
+          "text": "hai",
+          "start": 39.78595734401435,
+          "end": 39.896987922648805
+        },
+        {
+          "text": "Gemini",
+          "start": 40.11904907991772,
+          "end": 40.48915100869925
+        },
+        {
+          "text": "Transcribe",
+          "start": 40.563171394455566,
+          "end": 41.155334480506006
+        },
+        {
+          "text": "One.",
+          "start": 41.22935486626231,
+          "end": 41.895538338069066
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Second model hai Gemini Transcribe One.",
+          "start": 39.15678406508575,
+          "end": 41.895538338069066
+        }
+      ]
+    },
+    {
+      "text": "Ye stenographer hai, poori recording baad mein likhta hai.",
+      "sceneType": "character",
+      "props": {
+        "act": 2,
+        "title": "STENOGRAPHER",
+        "who": "b",
+        "hold": "notepad",
+        "accent": "green"
+      },
+      "start": 41.96955872382537,
+      "end": 45.59655762588435,
+      "words": [
+        {
+          "text": "Ye",
+          "start": 41.96955872382537,
+          "end": 42.04357910958167
+        },
+        {
+          "text": "stenographer",
+          "start": 42.117599495337984,
+          "end": 42.85780335290104
+        },
+        {
+          "text": "hai,",
+          "start": 42.89481354577919,
+          "end": 43.30192566743887
+        },
+        {
+          "text": "poori",
+          "start": 43.37594605319518,
+          "end": 43.6720275962204
+        },
+        {
+          "text": "recording",
+          "start": 43.70903778909856,
+          "end": 44.26419068227085
+        },
+        {
+          "text": "baad",
+          "start": 44.3132291878344,
+          "end": 44.48625183953976
+        },
+        {
+          "text": "mein",
+          "start": 44.56027222529607,
+          "end": 44.63429261105238
+        },
+        {
+          "text": "likhta",
+          "start": 44.659274491245135,
+          "end": 44.95535603427036
+        },
+        {
+          "text": "hai.",
+          "start": 44.979412659641156,
+          "end": 45.52253724012805
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Ye stenographer hai,",
+          "start": 41.96955872382537,
+          "end": 43.30192566743887
+        },
+        {
+          "text": "poori recording baad mein likhta hai.",
+          "start": 43.37594605319518,
+          "end": 45.52253724012805
+        }
+      ]
+    },
+    {
+      "text": "One request mein eight hours tak ki audio.",
+      "sceneType": "stat",
+      "props": {
+        "act": 2,
+        "title": "LAMBI RECORDING",
+        "kicker": "ONE REQUEST",
+        "value": "8 hrs",
+        "sub": "continuous audio",
+        "source": "Google blog",
+        "accent": "green",
+        "src": "google-blog"
+      },
+      "start": 45.59655762588435,
+      "end": 48.298301705989516,
+      "words": [
+        {
+          "text": "One",
+          "start": 45.59655762588435,
+          "end": 45.892639168909575
+        },
+        {
+          "text": "request",
+          "start": 45.96665955466588,
+          "end": 46.262741097691105
+        },
+        {
+          "text": "mein",
+          "start": 46.299751290569255,
+          "end": 46.55882264071633
+        },
+        {
+          "text": "eight",
+          "start": 46.632843026472635,
+          "end": 46.85490418374155
+        },
+        {
+          "text": "hours",
+          "start": 46.8919143766197,
+          "end": 47.07696534101047
+        },
+        {
+          "text": "tak",
+          "start": 47.15098572676678,
+          "end": 47.29902649827938
+        },
+        {
+          "text": "ki",
+          "start": 47.33603669115753,
+          "end": 47.447067269792
+        },
+        {
+          "text": "audio.",
+          "start": 47.5210876555483,
+          "end": 48.26129151311136
+        }
+      ],
+      "chunks": [
+        {
+          "text": "One request mein eight hours",
+          "start": 45.59655762588435,
+          "end": 47.07696534101047
+        },
+        {
+          "text": "tak ki audio.",
+          "start": 47.15098572676678,
+          "end": 48.26129151311136
+        }
+      ]
+    },
+    {
+      "text": "Har word ka timestamp milta hai,",
+      "sceneType": "json",
+      "props": {
+        "act": 2,
+        "title": "WORD KA TIME",
+        "label": "WORDS",
+        "lines": [
+          {
+            "k": "\"Mera\"",
+            "v": "0.42s"
+          },
+          {
+            "k": "\"order\"",
+            "v": "0.71s"
+          },
+          {
+            "k": "\"AB-7731\"",
+            "v": "1.05s",
+            "hl": true
+          }
+        ],
+        "accent": "green"
+      },
+      "start": 48.298301705989516,
+      "end": 50.48190308580053,
+      "words": [
+        {
+          "text": "Har",
+          "start": 48.298301705989516,
+          "end": 48.40933228462397
+        },
+        {
+          "text": "word",
+          "start": 48.55737305613658,
+          "end": 48.7794342134055
+        },
+        {
+          "text": "ka",
+          "start": 48.8534545991618,
+          "end": 48.92747498491811
+        },
+        {
+          "text": "timestamp",
+          "start": 49.149536142187024,
+          "end": 49.667678842481166
+        },
+        {
+          "text": "milta",
+          "start": 49.70468903535932,
+          "end": 50.00077057838455
+        },
+        {
+          "text": "hai,",
+          "start": 50.037780771262696,
+          "end": 50.407882700044226
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Har word ka timestamp milta hai,",
+          "start": 48.298301705989516,
+          "end": 50.407882700044226
+        }
+      ]
+    },
+    {
+      "text": "aur fifteen minute ki recording mein eight speakers alag-alag pehchaanta hai.",
+      "sceneType": "output",
+      "props": {
+        "act": 2,
+        "title": "KAUN BOLA?",
+        "rows": [
+          {
+            "label": "SPEAKER 1",
+            "value": "Order nahi aaya."
+          },
+          {
+            "label": "SPEAKER 2",
+            "value": "Main check karta hoon."
+          },
+          {
+            "label": "LIMIT",
+            "value": "8 speakers, 15 min tak"
+          }
+        ],
+        "accent": "green",
+        "src": "google-blog"
+      },
+      "start": 50.48190308580053,
+      "end": 54.92312623117888,
+      "words": [
+        {
+          "text": "aur",
+          "start": 50.48190308580053,
+          "end": 50.629943857313144
+        },
+        {
+          "text": "fifteen",
+          "start": 50.70396424306945,
+          "end": 51.03705597897282
+        },
+        {
+          "text": "minute",
+          "start": 51.07406617185098,
+          "end": 51.29612732911989
+        },
+        {
+          "text": "ki",
+          "start": 51.370147714876204,
+          "end": 51.44416810063251
+        },
+        {
+          "text": "recording",
+          "start": 51.49320660619606,
+          "end": 51.88829041517034
+        },
+        {
+          "text": "mein",
+          "start": 51.962310800926645,
+          "end": 52.33241272970818
+        },
+        {
+          "text": "eight",
+          "start": 52.40643311546448,
+          "end": 52.55447388697709
+        },
+        {
+          "text": "speakers",
+          "start": 52.628494272733406,
+          "end": 53.220657358783846
+        },
+        {
+          "text": "alag-alag",
+          "start": 53.29467774454015,
+          "end": 53.66477967332168
+        },
+        {
+          "text": "pehchaanta",
+          "start": 53.73880005907799,
+          "end": 54.25694275937213
+        },
+        {
+          "text": "hai.",
+          "start": 54.29395295225028,
+          "end": 54.84910584542257
+        }
+      ],
+      "chunks": [
+        {
+          "text": "aur fifteen minute ki recording",
+          "start": 50.48190308580053,
+          "end": 51.88829041517034
+        },
+        {
+          "text": "mein eight speakers alag-alag pehchaanta",
+          "start": 51.962310800926645,
+          "end": 54.25694275937213
+        },
+        {
+          "text": "hai.",
+          "start": 54.29395295225028,
+          "end": 54.84910584542257
+        }
+      ]
+    },
+    {
+      "text": "Aur one thousand tak apne custom words bhi de sakte ho.",
+      "sceneType": "form",
+      "props": {
+        "act": 2,
+        "title": "CUSTOM WORDS",
+        "heading": "VOCABULARY",
+        "fields": [
+          {
+            "label": "Brand",
+            "value": "FoodDash"
+          },
+          {
+            "label": "Order",
+            "value": "AB-7731"
+          },
+          {
+            "label": "Limit",
+            "value": "1,000 terms"
+          }
+        ],
+        "accent": "green",
+        "src": "google-blog"
+      },
+      "start": 54.92312623117888,
+      "end": 58.4390945546034,
+      "words": [
+        {
+          "text": "Aur",
+          "start": 54.92312623117888,
+          "end": 55.071167002691496
+        },
+        {
+          "text": "one",
+          "start": 55.145187388447795,
+          "end": 55.29322815996041
+        },
+        {
+          "text": "thousand",
+          "start": 55.44126893147302,
+          "end": 55.81137086025455
+        },
+        {
+          "text": "tak",
+          "start": 55.885391246010855,
+          "end": 56.10745240327977
+        },
+        {
+          "text": "apne",
+          "start": 56.18147278903608,
+          "end": 56.4775543320613
+        },
+        {
+          "text": "custom",
+          "start": 56.5515747178176,
+          "end": 56.995697032355444
+        },
+        {
+          "text": "words",
+          "start": 57.06971741811174,
+          "end": 57.21775818962436
+        },
+        {
+          "text": "bhi",
+          "start": 57.29177857538067,
+          "end": 57.36579896113697
+        },
+        {
+          "text": "de",
+          "start": 57.402809154015124,
+          "end": 57.51383973264958
+        },
+        {
+          "text": "sakte",
+          "start": 57.550849925527736,
+          "end": 57.8099212756748
+        },
+        {
+          "text": "ho.",
+          "start": 57.84693146855296,
+          "end": 58.40208436172525
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Aur one thousand tak apne",
+          "start": 54.92312623117888,
+          "end": 56.4775543320613
+        },
+        {
+          "text": "custom words bhi de sakte ho.",
+          "start": 56.5515747178176,
+          "end": 58.40208436172525
+        }
+      ]
+    },
+    {
+      "text": "Ab numbers. Google kehta hai Live One, Voice Arena leaderboard pe number one hai.",
+      "sceneType": "stat",
+      "props": {
+        "act": 2,
+        "title": "GOOGLE KA DAAWA",
+        "kicker": "GOOGLE-REPORTED",
+        "value": "#1",
+        "sub": "Voice Arena, streaming WER",
+        "dark": true,
+        "source": "Google blog",
+        "src": "google-blog"
+      },
+      "start": 58.4390945546034,
+      "end": 64.47175599374233,
+      "words": [
+        {
+          "text": "Ab",
+          "start": 58.4390945546034,
+          "end": 58.62414551899417
+        },
+        {
+          "text": "numbers.",
+          "start": 58.69816590475047,
+          "end": 59.58641053382615
+        },
+        {
+          "text": "Google",
+          "start": 59.66043091958245,
+          "end": 59.88249207685136
+        },
+        {
+          "text": "kehta",
+          "start": 59.95651246260767,
+          "end": 60.2525940056329
+        },
+        {
+          "text": "hai",
+          "start": 60.28960419851104,
+          "end": 60.400634777145505
+        },
+        {
+          "text": "Live",
+          "start": 60.77073670592704,
+          "end": 61.06681824895226
+        },
+        {
+          "text": "One,",
+          "start": 61.14083863470856,
+          "end": 61.5849609492464
+        },
+        {
+          "text": "Voice",
+          "start": 61.62197114212454,
+          "end": 61.88104249227162
+        },
+        {
+          "text": "Arena",
+          "start": 61.955062878027924,
+          "end": 62.25114442105315
+        },
+        {
+          "text": "leaderboard",
+          "start": 62.39918519256576,
+          "end": 62.9173278928599
+        },
+        {
+          "text": "pe",
+          "start": 62.99134827861621,
+          "end": 63.13938905012881
+        },
+        {
+          "text": "number",
+          "start": 63.21340943588512,
+          "end": 63.50949097891035
+        },
+        {
+          "text": "one",
+          "start": 63.657531750422955,
+          "end": 63.80557252193557
+        },
+        {
+          "text": "hai.",
+          "start": 63.87959290769188,
+          "end": 64.39773560798601
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Ab numbers.",
+          "start": 58.4390945546034,
+          "end": 59.58641053382615
+        },
+        {
+          "text": "Google kehta hai Live One,",
+          "start": 59.66043091958245,
+          "end": 61.5849609492464
+        },
+        {
+          "text": "Voice Arena leaderboard pe number",
+          "start": 61.62197114212454,
+          "end": 63.50949097891035
+        },
+        {
+          "text": "one hai.",
+          "start": 63.657531750422955,
+          "end": 64.39773560798601
+        }
+      ]
+    },
+    {
+      "text": "Par Artificial Analysis ki list mein Live One number three pe hai.",
+      "sceneType": "stat",
+      "props": {
+        "act": 2,
+        "title": "DOOSRI LIST",
+        "kicker": "ARTIFICIAL ANALYSIS",
+        "value": "#3",
+        "sub": "streaming WER 2.6%",
+        "source": "cited in Google blog",
+        "src": "google-blog"
+      },
+      "start": 64.47175599374233,
+      "end": 68.73995648741531,
+      "words": [
+        {
+          "text": "Par",
+          "start": 64.47175599374233,
+          "end": 64.69381715101125
+        },
+        {
+          "text": "Artificial",
+          "start": 64.76783753676754,
+          "end": 65.24897004418352
+        },
+        {
+          "text": "Analysis",
+          "start": 65.2859802370617,
+          "end": 65.73010255159953
+        },
+        {
+          "text": "ki",
+          "start": 65.80412293735583,
+          "end": 65.87814332311214
+        },
+        {
+          "text": "list",
+          "start": 65.95216370886844,
+          "end": 66.17422486613735
+        },
+        {
+          "text": "mein",
+          "start": 66.24824525189365,
+          "end": 66.54432679491889
+        },
+        {
+          "text": "Live",
+          "start": 66.61834718067519,
+          "end": 66.91442872370041
+        },
+        {
+          "text": "One",
+          "start": 66.98844910945672,
+          "end": 67.21051026672563
+        },
+        {
+          "text": "number",
+          "start": 67.28453065248195,
+          "end": 67.50659180975086
+        },
+        {
+          "text": "three",
+          "start": 67.65463258126347,
+          "end": 67.87669373853238
+        },
+        {
+          "text": "pe",
+          "start": 67.9507141242887,
+          "end": 68.06174470292315
+        },
+        {
+          "text": "hai.",
+          "start": 68.0987548958013,
+          "end": 68.7158998620445
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Par Artificial Analysis ki list",
+          "start": 64.47175599374233,
+          "end": 66.17422486613735
+        },
+        {
+          "text": "mein Live One number three",
+          "start": 66.24824525189365,
+          "end": 67.87669373853238
+        },
+        {
+          "text": "pe hai.",
+          "start": 67.9507141242887,
+          "end": 68.7158998620445
+        }
+      ]
+    },
+    {
+      "text": "Transcribe One ka error rate two point two percent hai, matlab hundred mein lagbhag two words galat.",
+      "sceneType": "bars",
+      "props": {
+        "act": 2,
+        "title": "ERROR RATE",
+        "heading": "ARTIFICIAL ANALYSIS · WER",
+        "bars": [
+          {
+            "label": "Transcribe 1 (batch)",
+            "value": 2.2,
+            "display": "2.2%",
+            "color": "green"
+          },
+          {
+            "label": "Live 1 (streaming)",
+            "value": 2.6,
+            "display": "2.6%",
+            "color": "purple"
+          }
+        ],
+        "foot": "kam = behtar",
+        "src": "google-blog"
+      },
+      "start": 68.73995648741531,
+      "end": 74.79759980674697,
+      "words": [
+        {
+          "text": "Transcribe",
+          "start": 68.73995648741531,
+          "end": 69.28308106790219
+        },
+        {
+          "text": "One",
+          "start": 69.3571014536585,
+          "end": 69.50514222517111
+        },
+        {
+          "text": "ka",
+          "start": 69.57916261092743,
+          "end": 69.65318299668373
+        },
+        {
+          "text": "error",
+          "start": 69.72720338244004,
+          "end": 69.94926453970895
+        },
+        {
+          "text": "rate",
+          "start": 70.02328492546526,
+          "end": 70.31936646849047
+        },
+        {
+          "text": "two",
+          "start": 70.35637666136864,
+          "end": 70.49238912019584
+        },
+        {
+          "text": "point",
+          "start": 70.5414276257594,
+          "end": 70.83750916878462
+        },
+        {
+          "text": "two",
+          "start": 70.87451936166276,
+          "end": 71.01053182048999
+        },
+        {
+          "text": "percent",
+          "start": 71.05957032605353,
+          "end": 71.42967225483507
+        },
+        {
+          "text": "hai,",
+          "start": 71.46668244771321,
+          "end": 71.8737945693729
+        },
+        {
+          "text": "matlab",
+          "start": 71.91080476225105,
+          "end": 72.16987611239813
+        },
+        {
+          "text": "hundred",
+          "start": 72.24389649815443,
+          "end": 72.61399842693596
+        },
+        {
+          "text": "mein",
+          "start": 72.68801881269226,
+          "end": 72.98410035571749
+        },
+        {
+          "text": "lagbhag",
+          "start": 73.02111054859564,
+          "end": 73.57626344176794
+        },
+        {
+          "text": "two",
+          "start": 73.72430421328055,
+          "end": 73.82330647922961
+        },
+        {
+          "text": "words",
+          "start": 73.8473631046004,
+          "end": 73.98337556342761
+        },
+        {
+          "text": "galat.",
+          "start": 74.02038575630577,
+          "end": 74.76058961386882
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Transcribe One ka error rate",
+          "start": 68.73995648741531,
+          "end": 70.31936646849047
+        },
+        {
+          "text": "two point two percent hai,",
+          "start": 70.35637666136864,
+          "end": 71.8737945693729
+        },
+        {
+          "text": "matlab hundred mein lagbhag two",
+          "start": 71.91080476225105,
+          "end": 73.82330647922961
+        },
+        {
+          "text": "words galat.",
+          "start": 73.8473631046004,
+          "end": 74.76058961386882
+        }
+      ]
+    },
+    {
+      "text": "Aur Hindi? Blog mein Hindi ka alag se zikr nahi hai.",
+      "sceneType": "bubble",
+      "props": {
+        "act": 2,
+        "title": "AUR HINDI?",
+        "label": "BLOG MEIN",
+        "body": "93 languages. Hindi ka alag naam nahi.",
+        "dot": true
+      },
+      "start": 74.79759980674697,
+      "end": 78.83171083046564,
+      "words": [
+        {
+          "text": "Aur",
+          "start": 74.79759980674697,
+          "end": 74.94564057825959
+        },
+        {
+          "text": "Hindi?",
+          "start": 74.98265077113774,
+          "end": 75.7968750144571
+        },
+        {
+          "text": "Blog",
+          "start": 75.83388520733526,
+          "end": 76.16697694323862
+        },
+        {
+          "text": "mein",
+          "start": 76.24099732899495,
+          "end": 76.53707887202016
+        },
+        {
+          "text": "Hindi",
+          "start": 76.61109925777646,
+          "end": 76.8331604150454
+        },
+        {
+          "text": "ka",
+          "start": 76.9071808008017,
+          "end": 77.12924195807061
+        },
+        {
+          "text": "alag",
+          "start": 77.2032623438269,
+          "end": 77.42532350109583
+        },
+        {
+          "text": "se",
+          "start": 77.46233369397399,
+          "end": 77.57336427260844
+        },
+        {
+          "text": "zikr",
+          "start": 77.64738465836476,
+          "end": 77.94346620138997
+        },
+        {
+          "text": "nahi",
+          "start": 77.98047639426812,
+          "end": 78.20253755153703
+        },
+        {
+          "text": "hai.",
+          "start": 78.23954774441519,
+          "end": 78.75769044470934
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Aur Hindi?",
+          "start": 74.79759980674697,
+          "end": 75.7968750144571
+        },
+        {
+          "text": "Blog mein Hindi ka alag",
+          "start": 75.83388520733526,
+          "end": 77.42532350109583
+        },
+        {
+          "text": "se zikr nahi hai.",
+          "start": 77.46233369397399,
+          "end": 78.75769044470934
+        }
+      ]
+    },
+    {
+      "text": "Toh apni Hinglish call pe khud test karo.",
+      "sceneType": "summary",
+      "props": {
+        "act": 2,
+        "title": "KHUD TEST KARO",
+        "heading": "CHECKLIST",
+        "items": [
+          "Apni ek call lo",
+          "Order IDs check karo",
+          "Error khud gino"
+        ]
+      },
+      "start": 78.83171083046564,
+      "end": 81.38541413905818,
+      "words": [
+        {
+          "text": "Toh",
+          "start": 78.83171083046564,
+          "end": 78.90573121622195
+        },
+        {
+          "text": "apni",
+          "start": 78.97975160197825,
+          "end": 79.20181275924716
+        },
+        {
+          "text": "Hinglish",
+          "start": 79.27583314500349,
+          "end": 79.645935073785
+        },
+        {
+          "text": "call",
+          "start": 79.71995545954131,
+          "end": 79.94201661681024
+        },
+        {
+          "text": "pe",
+          "start": 80.01603700256653,
+          "end": 80.16407777407915
+        },
+        {
+          "text": "khud",
+          "start": 80.23809815983545,
+          "end": 80.46015931710436
+        },
+        {
+          "text": "test",
+          "start": 80.57118989573883,
+          "end": 80.68222047437328
+        },
+        {
+          "text": "karo.",
+          "start": 80.7562408601296,
+          "end": 81.34840394618004
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Toh apni Hinglish call pe",
+          "start": 78.83171083046564,
+          "end": 80.16407777407915
+        },
+        {
+          "text": "khud test karo.",
+          "start": 80.23809815983545,
+          "end": 81.34840394618004
+        }
+      ]
+    },
+    {
+      "text": "Toh yaad rakho,",
+      "sceneType": "recap",
+      "props": {
+        "act": 3,
+        "title": "YAAD RAKHO",
+        "items": [],
+        "sunburst": true
+      },
+      "start": 81.38541413905818,
+      "end": 82.53273011828094,
+      "words": [
+        {
+          "text": "Toh",
+          "start": 81.38541413905818,
+          "end": 81.49644471769265
+        },
+        {
+          "text": "yaad",
+          "start": 81.57046510344895,
+          "end": 81.71850587496156
+        },
+        {
+          "text": "rakho,",
+          "start": 81.79252626071788,
+          "end": 82.38468934676833
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Toh yaad rakho,",
+          "start": 81.38541413905818,
+          "end": 82.38468934676833
+        }
+      ]
+    },
+    {
+      "text": "Live One call ke saath-saath likhta hai.",
+      "sceneType": "recap",
+      "props": {
+        "act": 3,
+        "title": "YAAD RAKHO",
+        "items": [
+          {
+            "name": "Live 1",
+            "verb": "call ke saath likhta hai",
+            "color": "purple"
+          }
+        ],
+        "src": "google-blog"
+      },
+      "start": 82.53273011828094,
+      "end": 85.34550477702055,
+      "words": [
+        {
+          "text": "Live",
+          "start": 82.53273011828094,
+          "end": 82.75479127554985
+        },
+        {
+          "text": "One",
+          "start": 82.82881166130615,
+          "end": 83.05087281857507
+        },
+        {
+          "text": "call",
+          "start": 83.19891359008768,
+          "end": 83.4209747473566
+        },
+        {
+          "text": "ke",
+          "start": 83.4949951331129,
+          "end": 83.64303590462552
+        },
+        {
+          "text": "saath-saath",
+          "start": 83.71705629038182,
+          "end": 84.23519899067597
+        },
+        {
+          "text": "likhta",
+          "start": 84.30921937643227,
+          "end": 84.60530091945749
+        },
+        {
+          "text": "hai.",
+          "start": 84.67932130521379,
+          "end": 85.19746400550794
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Live One call ke saath-saath",
+          "start": 82.53273011828094,
+          "end": 84.23519899067597
+        },
+        {
+          "text": "likhta hai.",
+          "start": 84.30921937643227,
+          "end": 85.19746400550794
+        }
+      ]
+    },
+    {
+      "text": "Transcribe One poori recording baad mein likhta hai.",
+      "sceneType": "recap",
+      "props": {
+        "act": 3,
+        "title": "YAAD RAKHO",
+        "items": [
+          {
+            "name": "Live 1",
+            "verb": "call ke saath likhta hai",
+            "color": "purple"
+          },
+          {
+            "name": "Transcribe 1",
+            "verb": "recording baad mein",
+            "color": "green"
+          }
+        ],
+        "src": "google-blog"
+      },
+      "start": 85.34550477702055,
+      "end": 88.45436097878539,
+      "words": [
+        {
+          "text": "Transcribe",
+          "start": 85.34550477702055,
+          "end": 85.78962709155839
+        },
+        {
+          "text": "One",
+          "start": 85.86364747731469,
+          "end": 86.0116882488273
+        },
+        {
+          "text": "poori",
+          "start": 86.23374940609622,
+          "end": 86.45581056336513
+        },
+        {
+          "text": "recording",
+          "start": 86.52983094912143,
+          "end": 87.04797364941558
+        },
+        {
+          "text": "baad",
+          "start": 87.12199403517188,
+          "end": 87.27003480668449
+        },
+        {
+          "text": "mein",
+          "start": 87.3440551924408,
+          "end": 87.45508577107526
+        },
+        {
+          "text": "likhta",
+          "start": 87.49209596395342,
+          "end": 87.71415712122233
+        },
+        {
+          "text": "hai.",
+          "start": 87.78817750697864,
+          "end": 88.38034059302908
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Transcribe One poori recording baad",
+          "start": 85.34550477702055,
+          "end": 87.27003480668449
+        },
+        {
+          "text": "mein likhta hai.",
+          "start": 87.3440551924408,
+          "end": 88.38034059302908
+        }
+      ]
+    },
+    {
+      "text": "Developers ke liye ye Gemini API aur AI Studio mein hai.",
+      "sceneType": "phone",
+      "props": {
+        "act": 3,
+        "title": "KAHAN MILEGA?",
+        "app": "Gemini API",
+        "line": "AI Studio",
+        "button": "Try it"
+      },
+      "start": 88.45436097878539,
+      "end": 92.63651277401667,
+      "words": [
+        {
+          "text": "Developers",
+          "start": 88.45436097878539,
+          "end": 88.89848329332322
+        },
+        {
+          "text": "ke",
+          "start": 88.97250367907952,
+          "end": 89.04652406483584
+        },
+        {
+          "text": "liye",
+          "start": 89.12054445059213,
+          "end": 89.41662599361737
+        },
+        {
+          "text": "ye",
+          "start": 89.49064637937367,
+          "end": 89.63868715088628
+        },
+        {
+          "text": "Gemini",
+          "start": 89.71270753664258,
+          "end": 90.08280946542412
+        },
+        {
+          "text": "API",
+          "start": 90.15682985118042,
+          "end": 90.82301332298717
+        },
+        {
+          "text": "aur",
+          "start": 90.89703370874348,
+          "end": 91.0450744802561
+        },
+        {
+          "text": "AI",
+          "start": 91.1190948660124,
+          "end": 91.34115602328131
+        },
+        {
+          "text": "Studio",
+          "start": 91.41517640903761,
+          "end": 91.78527833781915
+        },
+        {
+          "text": "mein",
+          "start": 91.85929872357546,
+          "end": 91.97032930220992
+        },
+        {
+          "text": "hai.",
+          "start": 92.00733949508806,
+          "end": 92.59950258113851
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Developers ke liye ye Gemini",
+          "start": 88.45436097878539,
+          "end": 90.08280946542412
+        },
+        {
+          "text": "API aur AI Studio mein hai.",
+          "start": 90.15682985118042,
+          "end": 92.59950258113851
+        }
+      ]
+    },
+    {
+      "text": "Tumhare kaam ka kaunsa hai, Live ya Recording?",
+      "sceneType": "specialists",
+      "props": {
+        "act": 3,
+        "title": "LIVE YA RECORDING?",
+        "cards": [
+          {
+            "name": "Live 1",
+            "who": "a",
+            "color": "purple"
+          },
+          {
+            "name": "Transcribe 1",
+            "who": "b",
+            "color": "green"
+          }
+        ]
+      },
+      "start": 92.63651277401667,
+      "end": 95.85639955441596,
+      "words": [
+        {
+          "text": "Tumhare",
+          "start": 92.63651277401667,
+          "end": 93.04362489567634
+        },
+        {
+          "text": "kaam",
+          "start": 93.0806350885545,
+          "end": 93.19166566718896
+        },
+        {
+          "text": "ka",
+          "start": 93.26568605294527,
+          "end": 93.33970643870157
+        },
+        {
+          "text": "kaunsa",
+          "start": 93.41372682445787,
+          "end": 93.7098083674831
+        },
+        {
+          "text": "hai,",
+          "start": 93.7838287532394,
+          "end": 94.15393068202094
+        },
+        {
+          "text": "Live",
+          "start": 94.30197145353355,
+          "end": 94.67207338231506
+        },
+        {
+          "text": "ya",
+          "start": 94.74609376807139,
+          "end": 94.82011415382769
+        },
+        {
+          "text": "Recording?",
+          "start": 94.894134539584,
+          "end": 95.70835878290336
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Tumhare kaam ka kaunsa hai,",
+          "start": 92.63651277401667,
+          "end": 94.15393068202094
+        },
+        {
+          "text": "Live ya Recording?",
+          "start": 94.30197145353355,
+          "end": 95.70835878290336
+        }
+      ]
+    },
+    {
+      "text": "Comment mein batao, aur aise explainers ke liye follow karo.",
+      "sceneType": "title",
+      "props": {
+        "act": 3,
+        "title": "FOLLOW KARO",
+        "chips": [
+          "Comment",
+          "Follow"
+        ]
+      },
+      "start": 95.85639955441596,
+      "end": 99.024,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 95.85639955441596,
+          "end": 96.00444032592858
+        },
+        {
+          "text": "mein",
+          "start": 96.02942220612134,
+          "end": 96.07846071168488
+        },
+        {
+          "text": "batao,",
+          "start": 96.1524810974412,
+          "end": 96.67062379773533
+        },
+        {
+          "text": "aur",
+          "start": 96.78165437636979,
+          "end": 96.89268495500424
+        },
+        {
+          "text": "aise",
+          "start": 96.96670534076056,
+          "end": 97.18876649802948
+        },
+        {
+          "text": "explainers",
+          "start": 97.26278688378578,
+          "end": 97.78092958407993
+        },
+        {
+          "text": "ke",
+          "start": 97.81793977695807,
+          "end": 97.85494996983623
+        },
+        {
+          "text": "liye",
+          "start": 97.92897035559253,
+          "end": 98.22505189861775
+        },
+        {
+          "text": "follow",
+          "start": 98.29907228437405,
+          "end": 98.52113344164297
+        },
+        {
+          "text": "karo.",
+          "start": 98.59515382739929,
+          "end": 99.03927614193712
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Comment mein batao,",
+          "start": 95.85639955441596,
+          "end": 96.67062379773533
+        },
+        {
+          "text": "aur aise explainers ke liye",
+          "start": 96.78165437636979,
+          "end": 98.22505189861775
+        },
+        {
+          "text": "follow karo.",
+          "start": 98.29907228437405,
+          "end": 99.03927614193712
+        }
+      ]
+    }
+  ]
+}

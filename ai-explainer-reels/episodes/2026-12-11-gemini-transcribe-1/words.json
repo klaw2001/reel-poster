@@ -1,0 +1,1329 @@
+{
+ "source": "elevenlabs scribe_v1",
+ "flow_id": "L6gS2rORWlJq9XFnfQ0O",
+ "speech_generation_id": "5PdNv74oq72AlZC8WGFR",
+ "transcript_generation_id": "mLysDNB1XLOwefMtZq4r",
+ "audio_duration": 106.96,
+ "words": [
+  {
+   "text": "Google",
+   "start": 0.0,
+   "end": 0.32
+  },
+  {
+   "text": "ne",
+   "start": 0.4,
+   "end": 0.64
+  },
+  {
+   "text": "two",
+   "start": 0.8,
+   "end": 0.96
+  },
+  {
+   "text": "naye",
+   "start": 1.04,
+   "end": 1.28
+  },
+  {
+   "text": "speech-to-text",
+   "start": 1.44,
+   "end": 2.32
+  },
+  {
+   "text": "models",
+   "start": 2.4,
+   "end": 2.8
+  },
+  {
+   "text": "launch",
+   "start": 2.88,
+   "end": 3.2
+  },
+  {
+   "text": "kiye",
+   "start": 3.32,
+   "end": 3.44
+  },
+  {
+   "text": "hain.",
+   "start": 3.48,
+   "end": 4.08
+  },
+  {
+   "text": "Ye",
+   "start": 4.16,
+   "end": 4.24
+  },
+  {
+   "text": "naya",
+   "start": 4.32,
+   "end": 4.56
+  },
+  {
+   "text": "kya",
+   "start": 4.64,
+   "end": 4.8
+  },
+  {
+   "text": "hai?",
+   "start": 4.88,
+   "end": 5.24
+  },
+  {
+   "text": "Socho",
+   "start": 5.52,
+   "end": 5.92
+  },
+  {
+   "text": "tum",
+   "start": 6.24,
+   "end": 6.32
+  },
+  {
+   "text": "kisi",
+   "start": 6.4,
+   "end": 6.72
+  },
+  {
+   "text": "food",
+   "start": 6.84,
+   "end": 6.96
+  },
+  {
+   "text": "app",
+   "start": 7.04,
+   "end": 7.2
+  },
+  {
+   "text": "ka",
+   "start": 7.28,
+   "end": 7.36
+  },
+  {
+   "text": "support",
+   "start": 7.44,
+   "end": 7.76
+  },
+  {
+   "text": "chalate",
+   "start": 7.84,
+   "end": 8.16
+  },
+  {
+   "text": "ho.",
+   "start": 8.24,
+   "end": 8.72
+  },
+  {
+   "text": "Customer",
+   "start": 8.96,
+   "end": 9.2
+  },
+  {
+   "text": "call",
+   "start": 9.28,
+   "end": 9.52
+  },
+  {
+   "text": "karta",
+   "start": 9.56,
+   "end": 9.84
+  },
+  {
+   "text": "hai.",
+   "start": 9.92,
+   "end": 10.48
+  },
+  {
+   "text": "Mera",
+   "start": 10.52,
+   "end": 10.72
+  },
+  {
+   "text": "order",
+   "start": 10.8,
+   "end": 11.12
+  },
+  {
+   "text": "A",
+   "start": 11.36,
+   "end": 11.52
+  },
+  {
+   "text": "B",
+   "start": 11.68,
+   "end": 11.92
+  },
+  {
+   "text": "seven",
+   "start": 12.0,
+   "end": 12.24
+  },
+  {
+   "text": "seven",
+   "start": 12.4,
+   "end": 12.56
+  },
+  {
+   "text": "three",
+   "start": 12.68,
+   "end": 12.8
+  },
+  {
+   "text": "one",
+   "start": 12.88,
+   "end": 13.04
+  },
+  {
+   "text": "abhi",
+   "start": 13.28,
+   "end": 13.52
+  },
+  {
+   "text": "tak",
+   "start": 13.56,
+   "end": 13.68
+  },
+  {
+   "text": "nahi",
+   "start": 13.76,
+   "end": 14.0
+  },
+  {
+   "text": "aaya.",
+   "start": 14.08,
+   "end": 14.72
+  },
+  {
+   "text": "Ye",
+   "start": 14.8,
+   "end": 14.96
+  },
+  {
+   "text": "poori",
+   "start": 15.04,
+   "end": 15.28
+  },
+  {
+   "text": "call",
+   "start": 15.44,
+   "end": 15.68
+  },
+  {
+   "text": "tumhe",
+   "start": 15.76,
+   "end": 16.08
+  },
+  {
+   "text": "text",
+   "start": 16.2,
+   "end": 16.32
+  },
+  {
+   "text": "mein",
+   "start": 16.4,
+   "end": 16.48
+  },
+  {
+   "text": "chahiye.",
+   "start": 16.56,
+   "end": 17.36
+  },
+  {
+   "text": "Aur",
+   "start": 17.4,
+   "end": 17.6
+  },
+  {
+   "text": "order",
+   "start": 17.68,
+   "end": 17.92
+  },
+  {
+   "text": "ID",
+   "start": 18.0,
+   "end": 18.24
+  },
+  {
+   "text": "jaise",
+   "start": 18.28,
+   "end": 18.56
+  },
+  {
+   "text": "letters",
+   "start": 18.64,
+   "end": 19.12
+  },
+  {
+   "text": "aur",
+   "start": 19.16,
+   "end": 19.2
+  },
+  {
+   "text": "numbers,",
+   "start": 19.28,
+   "end": 20.0
+  },
+  {
+   "text": "machine",
+   "start": 20.2,
+   "end": 20.4
+  },
+  {
+   "text": "ke",
+   "start": 20.48,
+   "end": 20.56
+  },
+  {
+   "text": "liye",
+   "start": 20.64,
+   "end": 20.88
+  },
+  {
+   "text": "sabse",
+   "start": 20.96,
+   "end": 21.36
+  },
+  {
+   "text": "mushkil",
+   "start": 21.413,
+   "end": 21.68
+  },
+  {
+   "text": "hote",
+   "start": 21.76,
+   "end": 22.0
+  },
+  {
+   "text": "hain.",
+   "start": 22.053,
+   "end": 22.72
+  },
+  {
+   "text": "Yahan",
+   "start": 22.8,
+   "end": 23.04
+  },
+  {
+   "text": "aate",
+   "start": 23.08,
+   "end": 23.36
+  },
+  {
+   "text": "hain",
+   "start": 23.413,
+   "end": 23.52
+  },
+  {
+   "text": "Google",
+   "start": 23.68,
+   "end": 24.0
+  },
+  {
+   "text": "ke",
+   "start": 24.08,
+   "end": 24.32
+  },
+  {
+   "text": "two",
+   "start": 24.4,
+   "end": 24.48
+  },
+  {
+   "text": "models.",
+   "start": 24.56,
+   "end": 25.44
+  },
+  {
+   "text": "First",
+   "start": 25.56,
+   "end": 25.68
+  },
+  {
+   "text": "model",
+   "start": 25.76,
+   "end": 26.08
+  },
+  {
+   "text": "hai",
+   "start": 26.16,
+   "end": 26.24
+  },
+  {
+   "text": "Gemini",
+   "start": 26.48,
+   "end": 26.88
+  },
+  {
+   "text": "Transcribe",
+   "start": 26.96,
+   "end": 27.6
+  },
+  {
+   "text": "Live",
+   "start": 27.68,
+   "end": 28.0
+  },
+  {
+   "text": "One.",
+   "start": 28.08,
+   "end": 28.8
+  },
+  {
+   "text": "Ye",
+   "start": 28.88,
+   "end": 29.04
+  },
+  {
+   "text": "live",
+   "start": 29.12,
+   "end": 29.36
+  },
+  {
+   "text": "commentator",
+   "start": 29.44,
+   "end": 30.0
+  },
+  {
+   "text": "hai,",
+   "start": 30.08,
+   "end": 30.56
+  },
+  {
+   "text": "call",
+   "start": 30.64,
+   "end": 30.88
+  },
+  {
+   "text": "chalte-chalte",
+   "start": 31.04,
+   "end": 31.68
+  },
+  {
+   "text": "likhta",
+   "start": 31.84,
+   "end": 32.16
+  },
+  {
+   "text": "hai.",
+   "start": 32.24,
+   "end": 32.8
+  },
+  {
+   "text": "Phone",
+   "start": 32.88,
+   "end": 33.12
+  },
+  {
+   "text": "line",
+   "start": 33.16,
+   "end": 33.36
+  },
+  {
+   "text": "ki",
+   "start": 33.44,
+   "end": 33.6
+  },
+  {
+   "text": "halki",
+   "start": 33.68,
+   "end": 34.0
+  },
+  {
+   "text": "awaaz",
+   "start": 34.08,
+   "end": 34.44
+  },
+  {
+   "text": "bhi",
+   "start": 34.46,
+   "end": 34.56
+  },
+  {
+   "text": "samajhta",
+   "start": 34.6,
+   "end": 35.0
+  },
+  {
+   "text": "hai.",
+   "start": 35.04,
+   "end": 35.6
+  },
+  {
+   "text": "Google",
+   "start": 35.68,
+   "end": 35.92
+  },
+  {
+   "text": "kehta",
+   "start": 36.0,
+   "end": 36.28
+  },
+  {
+   "text": "hai",
+   "start": 36.32,
+   "end": 36.4
+  },
+  {
+   "text": "ye",
+   "start": 36.8,
+   "end": 36.96
+  },
+  {
+   "text": "shor",
+   "start": 37.04,
+   "end": 37.28
+  },
+  {
+   "text": "mein",
+   "start": 37.36,
+   "end": 37.68
+  },
+  {
+   "text": "choti",
+   "start": 37.76,
+   "end": 38.107
+  },
+  {
+   "text": "replies,",
+   "start": 38.16,
+   "end": 38.8
+  },
+  {
+   "text": "aur",
+   "start": 38.88,
+   "end": 39.0
+  },
+  {
+   "text": "letters-numbers",
+   "start": 39.04,
+   "end": 40.08
+  },
+  {
+   "text": "pehle",
+   "start": 40.12,
+   "end": 40.4
+  },
+  {
+   "text": "se",
+   "start": 40.48,
+   "end": 40.72
+  },
+  {
+   "text": "behtar",
+   "start": 40.76,
+   "end": 41.12
+  },
+  {
+   "text": "pakadta",
+   "start": 41.16,
+   "end": 41.547
+  },
+  {
+   "text": "hai.",
+   "start": 41.573,
+   "end": 42.24
+  },
+  {
+   "text": "Second",
+   "start": 42.32,
+   "end": 42.64
+  },
+  {
+   "text": "model",
+   "start": 42.68,
+   "end": 42.96
+  },
+  {
+   "text": "hai",
+   "start": 43.0,
+   "end": 43.12
+  },
+  {
+   "text": "Gemini",
+   "start": 43.36,
+   "end": 43.76
+  },
+  {
+   "text": "Transcribe",
+   "start": 43.84,
+   "end": 44.48
+  },
+  {
+   "text": "One.",
+   "start": 44.56,
+   "end": 45.28
+  },
+  {
+   "text": "Ye",
+   "start": 45.36,
+   "end": 45.44
+  },
+  {
+   "text": "stenographer",
+   "start": 45.52,
+   "end": 46.32
+  },
+  {
+   "text": "hai,",
+   "start": 46.36,
+   "end": 46.8
+  },
+  {
+   "text": "poori",
+   "start": 46.88,
+   "end": 47.2
+  },
+  {
+   "text": "recording",
+   "start": 47.24,
+   "end": 47.84
+  },
+  {
+   "text": "baad",
+   "start": 47.893,
+   "end": 48.08
+  },
+  {
+   "text": "mein",
+   "start": 48.16,
+   "end": 48.24
+  },
+  {
+   "text": "likhta",
+   "start": 48.267,
+   "end": 48.587
+  },
+  {
+   "text": "hai.",
+   "start": 48.613,
+   "end": 49.2
+  },
+  {
+   "text": "One",
+   "start": 49.28,
+   "end": 49.6
+  },
+  {
+   "text": "request",
+   "start": 49.68,
+   "end": 50.0
+  },
+  {
+   "text": "mein",
+   "start": 50.04,
+   "end": 50.32
+  },
+  {
+   "text": "eight",
+   "start": 50.4,
+   "end": 50.64
+  },
+  {
+   "text": "hours",
+   "start": 50.68,
+   "end": 50.88
+  },
+  {
+   "text": "tak",
+   "start": 50.96,
+   "end": 51.12
+  },
+  {
+   "text": "ki",
+   "start": 51.16,
+   "end": 51.28
+  },
+  {
+   "text": "audio.",
+   "start": 51.36,
+   "end": 52.16
+  },
+  {
+   "text": "Har",
+   "start": 52.2,
+   "end": 52.32
+  },
+  {
+   "text": "word",
+   "start": 52.48,
+   "end": 52.72
+  },
+  {
+   "text": "ka",
+   "start": 52.8,
+   "end": 52.88
+  },
+  {
+   "text": "timestamp",
+   "start": 53.12,
+   "end": 53.68
+  },
+  {
+   "text": "milta",
+   "start": 53.72,
+   "end": 54.04
+  },
+  {
+   "text": "hai,",
+   "start": 54.08,
+   "end": 54.48
+  },
+  {
+   "text": "aur",
+   "start": 54.56,
+   "end": 54.72
+  },
+  {
+   "text": "fifteen",
+   "start": 54.8,
+   "end": 55.16
+  },
+  {
+   "text": "minute",
+   "start": 55.2,
+   "end": 55.44
+  },
+  {
+   "text": "ki",
+   "start": 55.52,
+   "end": 55.6
+  },
+  {
+   "text": "recording",
+   "start": 55.653,
+   "end": 56.08
+  },
+  {
+   "text": "mein",
+   "start": 56.16,
+   "end": 56.56
+  },
+  {
+   "text": "eight",
+   "start": 56.64,
+   "end": 56.8
+  },
+  {
+   "text": "speakers",
+   "start": 56.88,
+   "end": 57.52
+  },
+  {
+   "text": "alag-alag",
+   "start": 57.6,
+   "end": 58.0
+  },
+  {
+   "text": "pehchaanta",
+   "start": 58.08,
+   "end": 58.64
+  },
+  {
+   "text": "hai.",
+   "start": 58.68,
+   "end": 59.28
+  },
+  {
+   "text": "Aur",
+   "start": 59.36,
+   "end": 59.52
+  },
+  {
+   "text": "one",
+   "start": 59.6,
+   "end": 59.76
+  },
+  {
+   "text": "thousand",
+   "start": 59.92,
+   "end": 60.32
+  },
+  {
+   "text": "tak",
+   "start": 60.4,
+   "end": 60.64
+  },
+  {
+   "text": "apne",
+   "start": 60.72,
+   "end": 61.04
+  },
+  {
+   "text": "custom",
+   "start": 61.12,
+   "end": 61.6
+  },
+  {
+   "text": "words",
+   "start": 61.68,
+   "end": 61.84
+  },
+  {
+   "text": "bhi",
+   "start": 61.92,
+   "end": 62.0
+  },
+  {
+   "text": "de",
+   "start": 62.04,
+   "end": 62.16
+  },
+  {
+   "text": "sakte",
+   "start": 62.2,
+   "end": 62.48
+  },
+  {
+   "text": "ho.",
+   "start": 62.52,
+   "end": 63.12
+  },
+  {
+   "text": "Ab",
+   "start": 63.16,
+   "end": 63.36
+  },
+  {
+   "text": "numbers.",
+   "start": 63.44,
+   "end": 64.4
+  },
+  {
+   "text": "Google",
+   "start": 64.48,
+   "end": 64.72
+  },
+  {
+   "text": "kehta",
+   "start": 64.8,
+   "end": 65.12
+  },
+  {
+   "text": "hai",
+   "start": 65.16,
+   "end": 65.28
+  },
+  {
+   "text": "Live",
+   "start": 65.68,
+   "end": 66.0
+  },
+  {
+   "text": "One,",
+   "start": 66.08,
+   "end": 66.56
+  },
+  {
+   "text": "Voice",
+   "start": 66.6,
+   "end": 66.88
+  },
+  {
+   "text": "Arena",
+   "start": 66.96,
+   "end": 67.28
+  },
+  {
+   "text": "leaderboard",
+   "start": 67.44,
+   "end": 68.0
+  },
+  {
+   "text": "pe",
+   "start": 68.08,
+   "end": 68.24
+  },
+  {
+   "text": "number",
+   "start": 68.32,
+   "end": 68.64
+  },
+  {
+   "text": "one",
+   "start": 68.8,
+   "end": 68.96
+  },
+  {
+   "text": "hai.",
+   "start": 69.04,
+   "end": 69.6
+  },
+  {
+   "text": "Par",
+   "start": 69.68,
+   "end": 69.92
+  },
+  {
+   "text": "Artificial",
+   "start": 70.0,
+   "end": 70.52
+  },
+  {
+   "text": "Analysis",
+   "start": 70.56,
+   "end": 71.04
+  },
+  {
+   "text": "ki",
+   "start": 71.12,
+   "end": 71.2
+  },
+  {
+   "text": "list",
+   "start": 71.28,
+   "end": 71.52
+  },
+  {
+   "text": "mein",
+   "start": 71.6,
+   "end": 71.92
+  },
+  {
+   "text": "Live",
+   "start": 72.0,
+   "end": 72.32
+  },
+  {
+   "text": "One",
+   "start": 72.4,
+   "end": 72.64
+  },
+  {
+   "text": "number",
+   "start": 72.72,
+   "end": 72.96
+  },
+  {
+   "text": "three",
+   "start": 73.12,
+   "end": 73.36
+  },
+  {
+   "text": "pe",
+   "start": 73.44,
+   "end": 73.56
+  },
+  {
+   "text": "hai.",
+   "start": 73.6,
+   "end": 74.267
+  },
+  {
+   "text": "Transcribe",
+   "start": 74.293,
+   "end": 74.88
+  },
+  {
+   "text": "One",
+   "start": 74.96,
+   "end": 75.12
+  },
+  {
+   "text": "ka",
+   "start": 75.2,
+   "end": 75.28
+  },
+  {
+   "text": "error",
+   "start": 75.36,
+   "end": 75.6
+  },
+  {
+   "text": "rate",
+   "start": 75.68,
+   "end": 76.0
+  },
+  {
+   "text": "two",
+   "start": 76.04,
+   "end": 76.187
+  },
+  {
+   "text": "point",
+   "start": 76.24,
+   "end": 76.56
+  },
+  {
+   "text": "two",
+   "start": 76.6,
+   "end": 76.747
+  },
+  {
+   "text": "percent",
+   "start": 76.8,
+   "end": 77.2
+  },
+  {
+   "text": "hai,",
+   "start": 77.24,
+   "end": 77.68
+  },
+  {
+   "text": "matlab",
+   "start": 77.72,
+   "end": 78.0
+  },
+  {
+   "text": "hundred",
+   "start": 78.08,
+   "end": 78.48
+  },
+  {
+   "text": "mein",
+   "start": 78.56,
+   "end": 78.88
+  },
+  {
+   "text": "lagbhag",
+   "start": 78.92,
+   "end": 79.52
+  },
+  {
+   "text": "two",
+   "start": 79.68,
+   "end": 79.787
+  },
+  {
+   "text": "words",
+   "start": 79.813,
+   "end": 79.96
+  },
+  {
+   "text": "galat.",
+   "start": 80.0,
+   "end": 80.8
+  },
+  {
+   "text": "Aur",
+   "start": 80.84,
+   "end": 81.0
+  },
+  {
+   "text": "Hindi?",
+   "start": 81.04,
+   "end": 81.92
+  },
+  {
+   "text": "Blog",
+   "start": 81.96,
+   "end": 82.32
+  },
+  {
+   "text": "mein",
+   "start": 82.4,
+   "end": 82.72
+  },
+  {
+   "text": "Hindi",
+   "start": 82.8,
+   "end": 83.04
+  },
+  {
+   "text": "ka",
+   "start": 83.12,
+   "end": 83.36
+  },
+  {
+   "text": "alag",
+   "start": 83.44,
+   "end": 83.68
+  },
+  {
+   "text": "se",
+   "start": 83.72,
+   "end": 83.84
+  },
+  {
+   "text": "zikr",
+   "start": 83.92,
+   "end": 84.24
+  },
+  {
+   "text": "nahi",
+   "start": 84.28,
+   "end": 84.52
+  },
+  {
+   "text": "hai.",
+   "start": 84.56,
+   "end": 85.12
+  },
+  {
+   "text": "Toh",
+   "start": 85.2,
+   "end": 85.28
+  },
+  {
+   "text": "apni",
+   "start": 85.36,
+   "end": 85.6
+  },
+  {
+   "text": "Hinglish",
+   "start": 85.68,
+   "end": 86.08
+  },
+  {
+   "text": "call",
+   "start": 86.16,
+   "end": 86.4
+  },
+  {
+   "text": "pe",
+   "start": 86.48,
+   "end": 86.64
+  },
+  {
+   "text": "khud",
+   "start": 86.72,
+   "end": 86.96
+  },
+  {
+   "text": "test",
+   "start": 87.08,
+   "end": 87.2
+  },
+  {
+   "text": "karo.",
+   "start": 87.28,
+   "end": 87.92
+  },
+  {
+   "text": "Toh",
+   "start": 87.96,
+   "end": 88.08
+  },
+  {
+   "text": "yaad",
+   "start": 88.16,
+   "end": 88.32
+  },
+  {
+   "text": "rakho,",
+   "start": 88.4,
+   "end": 89.04
+  },
+  {
+   "text": "Live",
+   "start": 89.2,
+   "end": 89.44
+  },
+  {
+   "text": "One",
+   "start": 89.52,
+   "end": 89.76
+  },
+  {
+   "text": "call",
+   "start": 89.92,
+   "end": 90.16
+  },
+  {
+   "text": "ke",
+   "start": 90.24,
+   "end": 90.4
+  },
+  {
+   "text": "saath-saath",
+   "start": 90.48,
+   "end": 91.04
+  },
+  {
+   "text": "likhta",
+   "start": 91.12,
+   "end": 91.44
+  },
+  {
+   "text": "hai.",
+   "start": 91.52,
+   "end": 92.08
+  },
+  {
+   "text": "Transcribe",
+   "start": 92.24,
+   "end": 92.72
+  },
+  {
+   "text": "One",
+   "start": 92.8,
+   "end": 92.96
+  },
+  {
+   "text": "poori",
+   "start": 93.2,
+   "end": 93.44
+  },
+  {
+   "text": "recording",
+   "start": 93.52,
+   "end": 94.08
+  },
+  {
+   "text": "baad",
+   "start": 94.16,
+   "end": 94.32
+  },
+  {
+   "text": "mein",
+   "start": 94.4,
+   "end": 94.52
+  },
+  {
+   "text": "likhta",
+   "start": 94.56,
+   "end": 94.8
+  },
+  {
+   "text": "hai.",
+   "start": 94.88,
+   "end": 95.52
+  },
+  {
+   "text": "Developers",
+   "start": 95.6,
+   "end": 96.08
+  },
+  {
+   "text": "ke",
+   "start": 96.16,
+   "end": 96.24
+  },
+  {
+   "text": "liye",
+   "start": 96.32,
+   "end": 96.64
+  },
+  {
+   "text": "ye",
+   "start": 96.72,
+   "end": 96.88
+  },
+  {
+   "text": "Gemini",
+   "start": 96.96,
+   "end": 97.36
+  },
+  {
+   "text": "API",
+   "start": 97.44,
+   "end": 98.16
+  },
+  {
+   "text": "aur",
+   "start": 98.24,
+   "end": 98.4
+  },
+  {
+   "text": "AI",
+   "start": 98.48,
+   "end": 98.72
+  },
+  {
+   "text": "Studio",
+   "start": 98.8,
+   "end": 99.2
+  },
+  {
+   "text": "mein",
+   "start": 99.28,
+   "end": 99.4
+  },
+  {
+   "text": "hai.",
+   "start": 99.44,
+   "end": 100.08
+  },
+  {
+   "text": "Tumhare",
+   "start": 100.12,
+   "end": 100.56
+  },
+  {
+   "text": "kaam",
+   "start": 100.6,
+   "end": 100.72
+  },
+  {
+   "text": "ka",
+   "start": 100.8,
+   "end": 100.88
+  },
+  {
+   "text": "kaunsa",
+   "start": 100.96,
+   "end": 101.28
+  },
+  {
+   "text": "hai,",
+   "start": 101.36,
+   "end": 101.76
+  },
+  {
+   "text": "Live",
+   "start": 101.92,
+   "end": 102.32
+  },
+  {
+   "text": "ya",
+   "start": 102.4,
+   "end": 102.48
+  },
+  {
+   "text": "Recording?",
+   "start": 102.56,
+   "end": 103.44
+  },
+  {
+   "text": "Comment",
+   "start": 103.6,
+   "end": 103.76
+  },
+  {
+   "text": "mein",
+   "start": 103.787,
+   "end": 103.84
+  },
+  {
+   "text": "batao,",
+   "start": 103.92,
+   "end": 104.48
+  },
+  {
+   "text": "aur",
+   "start": 104.6,
+   "end": 104.72
+  },
+  {
+   "text": "aise",
+   "start": 104.8,
+   "end": 105.04
+  },
+  {
+   "text": "explainers",
+   "start": 105.12,
+   "end": 105.68
+  },
+  {
+   "text": "ke",
+   "start": 105.72,
+   "end": 105.76
+  },
+  {
+   "text": "liye",
+   "start": 105.84,
+   "end": 106.16
+  },
+  {
+   "text": "follow",
+   "start": 106.24,
+   "end": 106.48
+  },
+  {
+   "text": "karo.",
+   "start": 106.56,
+   "end": 107.04
+  }
+ ]
+}

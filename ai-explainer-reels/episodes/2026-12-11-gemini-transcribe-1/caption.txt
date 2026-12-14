@@ -1,0 +1,15 @@
+Google just launched 2 new speech to text models: one for live calls, one for finished recordings.
+
+Gemini Transcribe Live 1 writes along while a call is still happening. Google says it handles noisy phone lines, short replies and spelled-out order IDs better than before.
+
+Gemini Transcribe 1 works on a finished recording: up to 8 hours of audio in one request, a timestamp on every word, and 8 speakers told apart in a 15-minute recording.
+
+Google says Live 1 is number 1 on the Voice Arena leaderboard. On Artificial Analysis's list it sits at number 3.
+
+Developers can try both in the Gemini API and AI Studio.
+
+Source: Google's blog post on Gemini Transcribe 1, December 10, 2026.
+
+Comment LIVE or RECORDING to tell me which one fits your work.
+
+#AI #GeminiAI #SpeechToText #GoogleAI #TechExplained

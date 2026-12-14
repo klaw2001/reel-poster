@@ -1,5 +1,7 @@
 # reel-poster
 
+The reel-making pipeline (research, script, voice, render, caption) lives in `ai-explainer-reels/`; see its README and `skill/ai-explainer-reel/SKILL.md`. It doesn't touch the workflows below.
+
 Posts the daily reel from Claude to Instagram, either after you approve it or automatically.
 
 ```
@@ -15,7 +17,7 @@ Claude scheduled task ──git push──▶ queue/<date>/reel.mp4 + caption.tx
      comments the permalink, closes the issue
 ```
 
-The video goes straight to Meta's upload endpoint, so nothing needs to be hosted publicly. Each reel's result is saved in `queue/<date>/state.json`.
+The video goes to Meta's upload endpoint first. If Instagram refuses that upload, Instagram fetches the video from this repo's public raw URL instead, so keep this repo public. Each reel's result is saved in `queue/<date>/state.json`.
 
 ## One-time setup (about 15 minutes)
 

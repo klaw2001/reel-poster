@@ -1,0 +1,10 @@
+node_modules/
+out/
+public/audio/
+episodes/*/stills/
+.remotion/
+episodes/*/voice.final.mp3
+episodes/*/*.mp4
+episodes/*/voice.mp3
+.env
+.env.*
