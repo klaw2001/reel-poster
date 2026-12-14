@@ -1,0 +1,15 @@
+OpenAI just launched GPT-6.3 Astra. It can work on its own for hours and understand sound and video directly.
+
+OpenAI says the new persistent mode, in Codex and the Responses API, lets Astra work independently for hours, sometimes for more than a day, trying approaches and testing its own results.
+
+Astra now takes in sound directly, the way it reads text and images. In OpenAI's demo it rebuilt a tennis ball's path in 3D from the sound of the racket hits and the ball's motion.
+
+On OpenAI's own Terminal-Bench 4.1 table, Astra scores 67.3% against 65.8% for Claude Fable 5.2 and 61.2% for Gemini 4 Neon. These are OpenAI's numbers, so test it on your own work.
+
+It is rolling out in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users, and in the API.
+
+Source: OpenAI's announcement of GPT-6.3 Astra, December 11, 2026.
+
+Comment PERSISTENT or VIDEO to tell me which one you would use.
+
+#AI #OpenAI #ChatGPT #GPT6 #TechExplained

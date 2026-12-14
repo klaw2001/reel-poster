@@ -1,0 +1,2033 @@
+{
+  "episode": "2026-12-14-gpt-6-3-astra",
+  "audio": "2026-12-14-gpt-6-3-astra.mp3",
+  "audioDuration": 97.8,
+  "lines": [
+    {
+      "text": "OpenAI ne naya flagship model launch kiya hai, GPT six point three Astra.",
+      "sceneType": "title",
+      "props": {
+        "act": 1,
+        "title": "NAYA LAUNCH",
+        "chips": [
+          "GPT-6.3 Astra"
+        ],
+        "badge": "OpenAI",
+        "src": "openai-blog"
+      },
+      "start": 0,
+      "end": 6.16,
+      "words": [
+        {
+          "text": "OpenAI",
+          "start": 0,
+          "end": 0.56
+        },
+        {
+          "text": "ne",
+          "start": 0.72,
+          "end": 0.9
+        },
+        {
+          "text": "naya",
+          "start": 0.96,
+          "end": 1.36
+        },
+        {
+          "text": "flagship",
+          "start": 1.44,
+          "end": 1.92
+        },
+        {
+          "text": "model",
+          "start": 2,
+          "end": 2.24
+        },
+        {
+          "text": "launch",
+          "start": 2.4,
+          "end": 2.56
+        },
+        {
+          "text": "kiya",
+          "start": 2.6,
+          "end": 2.8
+        },
+        {
+          "text": "hai,",
+          "start": 2.88,
+          "end": 3.36
+        },
+        {
+          "text": "GPT",
+          "start": 3.52,
+          "end": 4
+        },
+        {
+          "text": "six",
+          "start": 4.16,
+          "end": 4.32
+        },
+        {
+          "text": "point",
+          "start": 4.48,
+          "end": 4.72
+        },
+        {
+          "text": "three",
+          "start": 4.8,
+          "end": 4.88
+        },
+        {
+          "text": "Astra.",
+          "start": 5.12,
+          "end": 6.08
+        }
+      ],
+      "chunks": [
+        {
+          "text": "OpenAI ne naya flagship model",
+          "start": 0,
+          "end": 2.24
+        },
+        {
+          "text": "launch kiya hai,",
+          "start": 2.4,
+          "end": 3.36
+        },
+        {
+          "text": "GPT six point three Astra.",
+          "start": 3.52,
+          "end": 6.08
+        }
+      ]
+    },
+    {
+      "text": "Ye naya kya hai?",
+      "sceneType": "bubble",
+      "props": {
+        "act": 1,
+        "title": "GPT-6.3 ASTRA",
+        "label": "OPENAI KEHTA HAI",
+        "body": "Sabse mushkil kaam ke liye.",
+        "tag": "YE NAYA KYA HAI?"
+      },
+      "start": 6.16,
+      "end": 7.68,
+      "words": [
+        {
+          "text": "Ye",
+          "start": 6.16,
+          "end": 6.24
+        },
+        {
+          "text": "naya",
+          "start": 6.32,
+          "end": 6.64
+        },
+        {
+          "text": "kya",
+          "start": 6.72,
+          "end": 6.88
+        },
+        {
+          "text": "hai?",
+          "start": 6.96,
+          "end": 7.12
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Ye naya kya hai?",
+          "start": 6.16,
+          "end": 7.12
+        }
+      ]
+    },
+    {
+      "text": "Socho tum AI se apni website banwa rahe ho.",
+      "sceneType": "character",
+      "props": {
+        "act": 1,
+        "title": "TUMHARA PROJECT",
+        "who": "a",
+        "hold": "phone"
+      },
+      "start": 7.68,
+      "end": 11.12,
+      "words": [
+        {
+          "text": "Socho",
+          "start": 7.68,
+          "end": 8
+        },
+        {
+          "text": "tum",
+          "start": 8.16,
+          "end": 8.48
+        },
+        {
+          "text": "AI",
+          "start": 8.56,
+          "end": 8.8
+        },
+        {
+          "text": "se",
+          "start": 8.88,
+          "end": 9.12
+        },
+        {
+          "text": "apni",
+          "start": 9.2,
+          "end": 9.44
+        },
+        {
+          "text": "website",
+          "start": 9.64,
+          "end": 9.84
+        },
+        {
+          "text": "banwa",
+          "start": 9.92,
+          "end": 10.16
+        },
+        {
+          "text": "rahe",
+          "start": 10.24,
+          "end": 10.4
+        },
+        {
+          "text": "ho.",
+          "start": 10.48,
+          "end": 11.04
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Socho tum AI se apni",
+          "start": 7.68,
+          "end": 9.44
+        },
+        {
+          "text": "website banwa rahe ho.",
+          "start": 9.64,
+          "end": 11.04
+        }
+      ]
+    },
+    {
+      "text": "Har thodi der mein wapas aake continue dabana padta hai.",
+      "sceneType": "phone",
+      "props": {
+        "act": 1,
+        "title": "BAAR BAAR CHECK",
+        "app": "AI chat",
+        "line": "Aage badhun?",
+        "button": "Continue"
+      },
+      "start": 11.12,
+      "end": 14.88,
+      "words": [
+        {
+          "text": "Har",
+          "start": 11.12,
+          "end": 11.2
+        },
+        {
+          "text": "thodi",
+          "start": 11.36,
+          "end": 11.68
+        },
+        {
+          "text": "der",
+          "start": 11.76,
+          "end": 11.92
+        },
+        {
+          "text": "mein",
+          "start": 12,
+          "end": 12.16
+        },
+        {
+          "text": "wapas",
+          "start": 12.24,
+          "end": 12.64
+        },
+        {
+          "text": "aake",
+          "start": 12.68,
+          "end": 12.96
+        },
+        {
+          "text": "continue",
+          "start": 13.12,
+          "end": 13.52
+        },
+        {
+          "text": "dabana",
+          "start": 13.56,
+          "end": 13.84
+        },
+        {
+          "text": "padta",
+          "start": 13.92,
+          "end": 14.24
+        },
+        {
+          "text": "hai.",
+          "start": 14.32,
+          "end": 14.8
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Har thodi der mein wapas",
+          "start": 11.12,
+          "end": 12.64
+        },
+        {
+          "text": "aake continue dabana padta hai.",
+          "start": 12.68,
+          "end": 14.8
+        }
+      ]
+    },
+    {
+      "text": "Aur agar bug video mein dikhta hai, toh AI ko samjhana mushkil.",
+      "sceneType": "mcq",
+      "props": {
+        "act": 1,
+        "title": "SAMJHAO KAISE?",
+        "question": "Bug kahan hai?",
+        "options": [
+          "Button",
+          "Scroll",
+          "Sound"
+        ],
+        "checked": -1
+      },
+      "start": 14.88,
+      "end": 19.2,
+      "words": [
+        {
+          "text": "Aur",
+          "start": 14.88,
+          "end": 14.96
+        },
+        {
+          "text": "agar",
+          "start": 15.08,
+          "end": 15.2
+        },
+        {
+          "text": "bug",
+          "start": 15.36,
+          "end": 15.6
+        },
+        {
+          "text": "video",
+          "start": 15.76,
+          "end": 15.92
+        },
+        {
+          "text": "mein",
+          "start": 15.96,
+          "end": 16.08
+        },
+        {
+          "text": "dikhta",
+          "start": 16.133,
+          "end": 16.4
+        },
+        {
+          "text": "hai,",
+          "start": 16.48,
+          "end": 16.88
+        },
+        {
+          "text": "toh",
+          "start": 16.92,
+          "end": 17.12
+        },
+        {
+          "text": "AI",
+          "start": 17.2,
+          "end": 17.44
+        },
+        {
+          "text": "ko",
+          "start": 17.52,
+          "end": 17.6
+        },
+        {
+          "text": "samjhana",
+          "start": 17.68,
+          "end": 18.16
+        },
+        {
+          "text": "mushkil.",
+          "start": 18.24,
+          "end": 19.12
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Aur agar bug video mein",
+          "start": 14.88,
+          "end": 16.08
+        },
+        {
+          "text": "dikhta hai, toh AI ko",
+          "start": 16.133,
+          "end": 17.6
+        },
+        {
+          "text": "samjhana mushkil.",
+          "start": 17.68,
+          "end": 19.12
+        }
+      ]
+    },
+    {
+      "text": "Astra two cheezein naya laata hai.",
+      "sceneType": "specialists",
+      "props": {
+        "act": 2,
+        "title": "TWO NAYI CHEEZEIN",
+        "cards": [
+          {
+            "name": "Persistent mode",
+            "who": "a",
+            "color": "purple"
+          },
+          {
+            "name": "Audio + video",
+            "who": "b",
+            "color": "green"
+          }
+        ],
+        "src": "openai-blog"
+      },
+      "start": 19.2,
+      "end": 21.88,
+      "words": [
+        {
+          "text": "Astra",
+          "start": 19.2,
+          "end": 19.6
+        },
+        {
+          "text": "two",
+          "start": 19.84,
+          "end": 20
+        },
+        {
+          "text": "cheezein",
+          "start": 20.08,
+          "end": 20.4
+        },
+        {
+          "text": "naya",
+          "start": 20.48,
+          "end": 20.72
+        },
+        {
+          "text": "laata",
+          "start": 20.8,
+          "end": 21.04
+        },
+        {
+          "text": "hai.",
+          "start": 21.12,
+          "end": 21.68
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Astra two cheezein naya laata hai.",
+          "start": 19.2,
+          "end": 21.68
+        }
+      ]
+    },
+    {
+      "text": "First, persistent mode.",
+      "sceneType": "title",
+      "props": {
+        "act": 2,
+        "title": "PERSISTENT MODE",
+        "chips": [
+          "Codex",
+          "Responses API"
+        ],
+        "accent": "purple",
+        "src": "openai-dev"
+      },
+      "start": 21.88,
+      "end": 23.76,
+      "words": [
+        {
+          "text": "First,",
+          "start": 21.88,
+          "end": 22.32
+        },
+        {
+          "text": "persistent",
+          "start": 22.4,
+          "end": 22.96
+        },
+        {
+          "text": "mode.",
+          "start": 23.04,
+          "end": 23.68
+        }
+      ],
+      "chunks": [
+        {
+          "text": "First, persistent mode.",
+          "start": 21.88,
+          "end": 23.68
+        }
+      ]
+    },
+    {
+      "text": "Ye us colleague jaisa hai jo raat bhar kaam karta rehta hai.",
+      "sceneType": "character",
+      "props": {
+        "act": 2,
+        "title": "RAAT BHAR KAAM",
+        "who": "a",
+        "hold": "notepad",
+        "accent": "purple"
+      },
+      "start": 23.76,
+      "end": 28.04,
+      "words": [
+        {
+          "text": "Ye",
+          "start": 23.76,
+          "end": 23.92
+        },
+        {
+          "text": "us",
+          "start": 24,
+          "end": 24.16
+        },
+        {
+          "text": "colleague",
+          "start": 24.24,
+          "end": 24.88
+        },
+        {
+          "text": "jaisa",
+          "start": 24.96,
+          "end": 25.44
+        },
+        {
+          "text": "hai",
+          "start": 25.52,
+          "end": 25.84
+        },
+        {
+          "text": "jo",
+          "start": 25.92,
+          "end": 26.16
+        },
+        {
+          "text": "raat",
+          "start": 26.187,
+          "end": 26.32
+        },
+        {
+          "text": "bhar",
+          "start": 26.4,
+          "end": 26.68
+        },
+        {
+          "text": "kaam",
+          "start": 26.72,
+          "end": 27.067
+        },
+        {
+          "text": "karta",
+          "start": 27.093,
+          "end": 27.6
+        },
+        {
+          "text": "rehta",
+          "start": 27.68,
+          "end": 27.92
+        },
+        {
+          "text": "hai.",
+          "start": 27.96,
+          "end": 28
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Ye us colleague jaisa hai",
+          "start": 23.76,
+          "end": 25.84
+        },
+        {
+          "text": "jo raat bhar kaam karta",
+          "start": 25.92,
+          "end": 27.6
+        },
+        {
+          "text": "rehta hai.",
+          "start": 27.68,
+          "end": 28
+        }
+      ]
+    },
+    {
+      "text": "OpenAI kehta hai ye ghanton tak, kabhi one day se bhi zyada, khud kaam karta hai.",
+      "sceneType": "stat",
+      "props": {
+        "act": 2,
+        "title": "OPENAI KA DAAWA",
+        "kicker": "OPENAI-REPORTED",
+        "value": "1+ day",
+        "sub": "persistent mode, at times",
+        "source": "OpenAI blog",
+        "src": "openai-blog"
+      },
+      "start": 28.04,
+      "end": 33.52,
+      "words": [
+        {
+          "text": "OpenAI",
+          "start": 28.04,
+          "end": 28.16
+        },
+        {
+          "text": "kehta",
+          "start": 28.2,
+          "end": 28.52
+        },
+        {
+          "text": "hai",
+          "start": 28.56,
+          "end": 28.72
+        },
+        {
+          "text": "ye",
+          "start": 28.96,
+          "end": 29.12
+        },
+        {
+          "text": "ghanton",
+          "start": 29.2,
+          "end": 29.68
+        },
+        {
+          "text": "tak,",
+          "start": 29.72,
+          "end": 30.16
+        },
+        {
+          "text": "kabhi",
+          "start": 30.2,
+          "end": 30.72
+        },
+        {
+          "text": "one",
+          "start": 30.8,
+          "end": 30.88
+        },
+        {
+          "text": "day",
+          "start": 30.96,
+          "end": 31.08
+        },
+        {
+          "text": "se",
+          "start": 31.12,
+          "end": 31.28
+        },
+        {
+          "text": "bhi",
+          "start": 31.3,
+          "end": 31.4
+        },
+        {
+          "text": "zyada,",
+          "start": 31.44,
+          "end": 32
+        },
+        {
+          "text": "khud",
+          "start": 32.04,
+          "end": 32.24
+        },
+        {
+          "text": "kaam",
+          "start": 32.32,
+          "end": 32.48
+        },
+        {
+          "text": "karta",
+          "start": 32.56,
+          "end": 32.88
+        },
+        {
+          "text": "hai.",
+          "start": 32.92,
+          "end": 33.44
+        }
+      ],
+      "chunks": [
+        {
+          "text": "OpenAI kehta hai ye ghanton",
+          "start": 28.04,
+          "end": 29.68
+        },
+        {
+          "text": "tak, kabhi one day se",
+          "start": 29.72,
+          "end": 31.28
+        },
+        {
+          "text": "bhi zyada, khud kaam karta hai.",
+          "start": 31.3,
+          "end": 33.44
+        }
+      ]
+    },
+    {
+      "text": "Khud approach try karta hai, test karta hai, aur result sudhaarta hai.",
+      "sceneType": "summary",
+      "props": {
+        "act": 2,
+        "title": "KHUD KAAM",
+        "heading": "PERSISTENT MODE",
+        "items": [
+          "Approach try",
+          "Khud test",
+          "Result sudhaaro"
+        ],
+        "accent": "purple",
+        "src": "openai-dev"
+      },
+      "start": 33.52,
+      "end": 38.52,
+      "words": [
+        {
+          "text": "Khud",
+          "start": 33.52,
+          "end": 33.76
+        },
+        {
+          "text": "approach",
+          "start": 33.84,
+          "end": 34.36
+        },
+        {
+          "text": "try",
+          "start": 34.38,
+          "end": 34.48
+        },
+        {
+          "text": "karta",
+          "start": 34.56,
+          "end": 34.88
+        },
+        {
+          "text": "hai,",
+          "start": 34.96,
+          "end": 35.36
+        },
+        {
+          "text": "test",
+          "start": 35.44,
+          "end": 35.76
+        },
+        {
+          "text": "karta",
+          "start": 35.8,
+          "end": 36.12
+        },
+        {
+          "text": "hai,",
+          "start": 36.16,
+          "end": 36.56
+        },
+        {
+          "text": "aur",
+          "start": 36.6,
+          "end": 36.76
+        },
+        {
+          "text": "result",
+          "start": 36.8,
+          "end": 37.28
+        },
+        {
+          "text": "sudhaarta",
+          "start": 37.32,
+          "end": 37.8
+        },
+        {
+          "text": "hai.",
+          "start": 37.84,
+          "end": 38.48
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Khud approach try karta hai,",
+          "start": 33.52,
+          "end": 35.36
+        },
+        {
+          "text": "test karta hai,",
+          "start": 35.44,
+          "end": 36.56
+        },
+        {
+          "text": "aur result sudhaarta hai.",
+          "start": 36.6,
+          "end": 38.48
+        }
+      ]
+    },
+    {
+      "text": "Second, Astra ab awaaz ko text aur images jaise seedha samajhta hai.",
+      "sceneType": "title",
+      "props": {
+        "act": 2,
+        "title": "AUDIO + VIDEO",
+        "chips": [
+          "Sound",
+          "Motion"
+        ],
+        "accent": "green",
+        "src": "openai-blog"
+      },
+      "start": 38.52,
+      "end": 44.6,
+      "words": [
+        {
+          "text": "Second,",
+          "start": 38.52,
+          "end": 39.36
+        },
+        {
+          "text": "Astra",
+          "start": 39.44,
+          "end": 39.92
+        },
+        {
+          "text": "ab",
+          "start": 40,
+          "end": 40.24
+        },
+        {
+          "text": "awaaz",
+          "start": 40.32,
+          "end": 40.773
+        },
+        {
+          "text": "ko",
+          "start": 40.8,
+          "end": 40.96
+        },
+        {
+          "text": "text",
+          "start": 41.2,
+          "end": 41.6
+        },
+        {
+          "text": "aur",
+          "start": 41.68,
+          "end": 41.84
+        },
+        {
+          "text": "images",
+          "start": 41.92,
+          "end": 42.32
+        },
+        {
+          "text": "jaise",
+          "start": 42.4,
+          "end": 42.88
+        },
+        {
+          "text": "seedha",
+          "start": 42.92,
+          "end": 43.36
+        },
+        {
+          "text": "samajhta",
+          "start": 43.44,
+          "end": 44.24
+        },
+        {
+          "text": "hai.",
+          "start": 44.32,
+          "end": 44.56
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Second,",
+          "start": 38.52,
+          "end": 39.36
+        },
+        {
+          "text": "Astra ab awaaz ko text",
+          "start": 39.44,
+          "end": 41.6
+        },
+        {
+          "text": "aur images jaise seedha samajhta",
+          "start": 41.68,
+          "end": 44.24
+        },
+        {
+          "text": "hai.",
+          "start": 44.32,
+          "end": 44.56
+        }
+      ]
+    },
+    {
+      "text": "OpenAI ke demo mein, tennis rally ki awaaz aur ball ki movement se,",
+      "sceneType": "bubble",
+      "props": {
+        "act": 2,
+        "title": "OPENAI DEMO",
+        "label": "TENNIS RALLY",
+        "body": "Racket ki awaaz + ball ki movement",
+        "dot": true,
+        "tag": "COMPANY DEMO"
+      },
+      "start": 44.6,
+      "end": 49.28,
+      "words": [
+        {
+          "text": "OpenAI",
+          "start": 44.6,
+          "end": 44.8
+        },
+        {
+          "text": "ke",
+          "start": 44.84,
+          "end": 44.96
+        },
+        {
+          "text": "demo",
+          "start": 45.04,
+          "end": 45.28
+        },
+        {
+          "text": "mein,",
+          "start": 45.36,
+          "end": 45.84
+        },
+        {
+          "text": "tennis",
+          "start": 45.88,
+          "end": 46.16
+        },
+        {
+          "text": "rally",
+          "start": 46.24,
+          "end": 46.48
+        },
+        {
+          "text": "ki",
+          "start": 46.56,
+          "end": 46.72
+        },
+        {
+          "text": "awaaz",
+          "start": 46.8,
+          "end": 47.307
+        },
+        {
+          "text": "aur",
+          "start": 47.36,
+          "end": 47.52
+        },
+        {
+          "text": "ball",
+          "start": 47.68,
+          "end": 47.92
+        },
+        {
+          "text": "ki",
+          "start": 48,
+          "end": 48.16
+        },
+        {
+          "text": "movement",
+          "start": 48.2,
+          "end": 48.64
+        },
+        {
+          "text": "se,",
+          "start": 48.72,
+          "end": 49.2
+        }
+      ],
+      "chunks": [
+        {
+          "text": "OpenAI ke demo mein,",
+          "start": 44.6,
+          "end": 45.84
+        },
+        {
+          "text": "tennis rally ki awaaz aur",
+          "start": 45.88,
+          "end": 47.52
+        },
+        {
+          "text": "ball ki movement se,",
+          "start": 47.68,
+          "end": 49.2
+        }
+      ]
+    },
+    {
+      "text": "Astra ne ball ka poora raasta three D mein bana diya.",
+      "sceneType": "output",
+      "props": {
+        "act": 2,
+        "title": "BALL KA RAASTA",
+        "rows": [
+          {
+            "label": "INPUT",
+            "value": "Tennis rally video"
+          },
+          {
+            "label": "OUTPUT",
+            "value": "Ball ka 3D path"
+          }
+        ],
+        "accent": "green",
+        "src": "openai-blog"
+      },
+      "start": 49.28,
+      "end": 53.16,
+      "words": [
+        {
+          "text": "Astra",
+          "start": 49.28,
+          "end": 49.68
+        },
+        {
+          "text": "ne",
+          "start": 49.8,
+          "end": 49.92
+        },
+        {
+          "text": "ball",
+          "start": 50,
+          "end": 50.24
+        },
+        {
+          "text": "ka",
+          "start": 50.32,
+          "end": 50.4
+        },
+        {
+          "text": "poora",
+          "start": 50.64,
+          "end": 50.96
+        },
+        {
+          "text": "raasta",
+          "start": 51.04,
+          "end": 51.44
+        },
+        {
+          "text": "three",
+          "start": 51.6,
+          "end": 51.76
+        },
+        {
+          "text": "D",
+          "start": 51.84,
+          "end": 51.92
+        },
+        {
+          "text": "mein",
+          "start": 52,
+          "end": 52.08
+        },
+        {
+          "text": "bana",
+          "start": 52.12,
+          "end": 52.32
+        },
+        {
+          "text": "diya.",
+          "start": 52.4,
+          "end": 53.04
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Astra ne ball ka poora",
+          "start": 49.28,
+          "end": 50.96
+        },
+        {
+          "text": "raasta three D mein bana diya.",
+          "start": 51.04,
+          "end": 53.04
+        }
+      ]
+    },
+    {
+      "text": "Ab numbers. OpenAI ki coding table mein Astra sixty seven point three percent,",
+      "sceneType": "bars",
+      "props": {
+        "act": 2,
+        "title": "OPENAI KI TABLE",
+        "heading": "TERMINAL-BENCH 4.1 · OPENAI TABLE",
+        "bars": [
+          {
+            "label": "GPT-6.3 Astra",
+            "value": 67.3,
+            "display": "67.3%",
+            "color": "green"
+          },
+          {
+            "label": "Claude Fable 5.2",
+            "value": 65.8,
+            "display": "65.8%",
+            "color": "purple"
+          },
+          {
+            "label": "Gemini 4 Neon",
+            "value": 61.2,
+            "display": "61.2%",
+            "color": "amber"
+          }
+        ],
+        "foot": "zyada = behtar",
+        "src": "openai-blog"
+      },
+      "start": 53.16,
+      "end": 58.92,
+      "words": [
+        {
+          "text": "Ab",
+          "start": 53.16,
+          "end": 53.28
+        },
+        {
+          "text": "numbers.",
+          "start": 53.52,
+          "end": 54.28
+        },
+        {
+          "text": "OpenAI",
+          "start": 54.48,
+          "end": 54.96
+        },
+        {
+          "text": "ki",
+          "start": 55.04,
+          "end": 55.2
+        },
+        {
+          "text": "coding",
+          "start": 55.36,
+          "end": 55.52
+        },
+        {
+          "text": "table",
+          "start": 55.6,
+          "end": 55.84
+        },
+        {
+          "text": "mein",
+          "start": 55.92,
+          "end": 56.08
+        },
+        {
+          "text": "Astra",
+          "start": 56.32,
+          "end": 56.72
+        },
+        {
+          "text": "sixty",
+          "start": 56.88,
+          "end": 57.2
+        },
+        {
+          "text": "seven",
+          "start": 57.28,
+          "end": 57.44
+        },
+        {
+          "text": "point",
+          "start": 57.6,
+          "end": 57.76
+        },
+        {
+          "text": "three",
+          "start": 57.92,
+          "end": 58
+        },
+        {
+          "text": "percent,",
+          "start": 58.16,
+          "end": 58.88
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Ab numbers.",
+          "start": 53.16,
+          "end": 54.28
+        },
+        {
+          "text": "OpenAI ki coding table mein",
+          "start": 54.48,
+          "end": 56.08
+        },
+        {
+          "text": "Astra sixty seven point three percent,",
+          "start": 56.32,
+          "end": 58.88
+        }
+      ]
+    },
+    {
+      "text": "aur Claude Fable sixty five point eight percent.",
+      "sceneType": "bars",
+      "props": {
+        "act": 2,
+        "title": "CODING TEST",
+        "heading": "TERMINAL-BENCH 4.1 · OPENAI TABLE",
+        "bars": [
+          {
+            "label": "GPT-6.3 Astra",
+            "value": 67.3,
+            "display": "67.3%",
+            "color": "green"
+          },
+          {
+            "label": "Claude Fable 5.2",
+            "value": 65.8,
+            "display": "65.8%",
+            "color": "purple"
+          },
+          {
+            "label": "Gemini 4 Neon",
+            "value": 61.2,
+            "display": "61.2%",
+            "color": "amber"
+          }
+        ],
+        "foot": "zyada = behtar",
+        "src": "openai-blog"
+      },
+      "start": 58.92,
+      "end": 62.44,
+      "words": [
+        {
+          "text": "aur",
+          "start": 58.92,
+          "end": 59.04
+        },
+        {
+          "text": "Claude",
+          "start": 59.12,
+          "end": 59.44
+        },
+        {
+          "text": "Fable",
+          "start": 59.52,
+          "end": 60.08
+        },
+        {
+          "text": "sixty",
+          "start": 60.16,
+          "end": 60.4
+        },
+        {
+          "text": "five",
+          "start": 60.48,
+          "end": 60.64
+        },
+        {
+          "text": "point",
+          "start": 60.72,
+          "end": 61.04
+        },
+        {
+          "text": "eight",
+          "start": 61.08,
+          "end": 61.44
+        },
+        {
+          "text": "percent.",
+          "start": 61.52,
+          "end": 62.4
+        }
+      ],
+      "chunks": [
+        {
+          "text": "aur Claude Fable sixty five",
+          "start": 58.92,
+          "end": 60.64
+        },
+        {
+          "text": "point eight percent.",
+          "start": 60.72,
+          "end": 62.4
+        }
+      ]
+    },
+    {
+      "text": "OpenAI kehta hai Astra ka cost per task, Fable ka lagbhag one tenth hai.",
+      "sceneType": "stat",
+      "props": {
+        "act": 2,
+        "title": "KITNA SASTA?",
+        "kicker": "COST PER TASK",
+        "value": "$4.40",
+        "sub": "vs $49.98 for Fable 5.2",
+        "source": "OpenAI blog",
+        "src": "openai-blog"
+      },
+      "start": 62.44,
+      "end": 67.96,
+      "words": [
+        {
+          "text": "OpenAI",
+          "start": 62.44,
+          "end": 62.72
+        },
+        {
+          "text": "kehta",
+          "start": 62.8,
+          "end": 63.2
+        },
+        {
+          "text": "hai",
+          "start": 63.44,
+          "end": 63.68
+        },
+        {
+          "text": "Astra",
+          "start": 63.72,
+          "end": 63.84
+        },
+        {
+          "text": "ka",
+          "start": 63.92,
+          "end": 64
+        },
+        {
+          "text": "cost",
+          "start": 64.16,
+          "end": 64.48
+        },
+        {
+          "text": "per",
+          "start": 64.56,
+          "end": 64.8
+        },
+        {
+          "text": "task,",
+          "start": 64.88,
+          "end": 65.44
+        },
+        {
+          "text": "Fable",
+          "start": 65.52,
+          "end": 65.84
+        },
+        {
+          "text": "ka",
+          "start": 65.92,
+          "end": 66.08
+        },
+        {
+          "text": "lagbhag",
+          "start": 66.24,
+          "end": 66.64
+        },
+        {
+          "text": "one",
+          "start": 66.72,
+          "end": 66.88
+        },
+        {
+          "text": "tenth",
+          "start": 67.04,
+          "end": 67.36
+        },
+        {
+          "text": "hai.",
+          "start": 67.4,
+          "end": 67.92
+        }
+      ],
+      "chunks": [
+        {
+          "text": "OpenAI kehta hai Astra ka",
+          "start": 62.44,
+          "end": 64
+        },
+        {
+          "text": "cost per task,",
+          "start": 64.16,
+          "end": 65.44
+        },
+        {
+          "text": "Fable ka lagbhag one tenth hai.",
+          "start": 65.52,
+          "end": 67.92
+        }
+      ]
+    },
+    {
+      "text": "Par ye numbers OpenAI ne khud diye hain, toh apne kaam pe khud test karo.",
+      "sceneType": "summary",
+      "props": {
+        "act": 2,
+        "title": "KHUD TEST KARO",
+        "heading": "CHECKLIST",
+        "items": [
+          "Apna ek project lo",
+          "Purane model se compare",
+          "Result khud dekho"
+        ]
+      },
+      "start": 67.96,
+      "end": 73.08,
+      "words": [
+        {
+          "text": "Par",
+          "start": 67.96,
+          "end": 68.08
+        },
+        {
+          "text": "ye",
+          "start": 68.16,
+          "end": 68.32
+        },
+        {
+          "text": "numbers",
+          "start": 68.36,
+          "end": 69.04
+        },
+        {
+          "text": "OpenAI",
+          "start": 69.12,
+          "end": 69.44
+        },
+        {
+          "text": "ne",
+          "start": 69.52,
+          "end": 69.68
+        },
+        {
+          "text": "khud",
+          "start": 69.76,
+          "end": 69.92
+        },
+        {
+          "text": "diye",
+          "start": 70,
+          "end": 70.24
+        },
+        {
+          "text": "hain,",
+          "start": 70.28,
+          "end": 70.72
+        },
+        {
+          "text": "toh",
+          "start": 70.773,
+          "end": 70.88
+        },
+        {
+          "text": "apne",
+          "start": 70.92,
+          "end": 71.24
+        },
+        {
+          "text": "kaam",
+          "start": 71.28,
+          "end": 71.52
+        },
+        {
+          "text": "pe",
+          "start": 71.6,
+          "end": 71.84
+        },
+        {
+          "text": "khud",
+          "start": 71.88,
+          "end": 72.12
+        },
+        {
+          "text": "test",
+          "start": 72.16,
+          "end": 72.4
+        },
+        {
+          "text": "karo.",
+          "start": 72.44,
+          "end": 73.04
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Par ye numbers OpenAI ne",
+          "start": 67.96,
+          "end": 69.68
+        },
+        {
+          "text": "khud diye hain,",
+          "start": 69.76,
+          "end": 70.72
+        },
+        {
+          "text": "toh apne kaam pe khud",
+          "start": 70.773,
+          "end": 72.12
+        },
+        {
+          "text": "test karo.",
+          "start": 72.16,
+          "end": 73.04
+        }
+      ]
+    },
+    {
+      "text": "Plus, Pro aur Business users ko pehle se three times zyada usage milega.",
+      "sceneType": "stat",
+      "props": {
+        "act": 2,
+        "title": "ZYADA USAGE",
+        "kicker": "PLUS · PRO · BUSINESS",
+        "value": "3x",
+        "sub": "vs GPT-6.2 Astra",
+        "source": "OpenAI blog",
+        "accent": "green",
+        "src": "openai-blog"
+      },
+      "start": 73.08,
+      "end": 78.427,
+      "words": [
+        {
+          "text": "Plus,",
+          "start": 73.08,
+          "end": 73.68
+        },
+        {
+          "text": "Pro",
+          "start": 73.72,
+          "end": 74
+        },
+        {
+          "text": "aur",
+          "start": 74.08,
+          "end": 74.32
+        },
+        {
+          "text": "Business",
+          "start": 74.4,
+          "end": 74.8
+        },
+        {
+          "text": "users",
+          "start": 74.853,
+          "end": 75.12
+        },
+        {
+          "text": "ko",
+          "start": 75.2,
+          "end": 75.28
+        },
+        {
+          "text": "pehle",
+          "start": 75.44,
+          "end": 75.76
+        },
+        {
+          "text": "se",
+          "start": 75.84,
+          "end": 76.08
+        },
+        {
+          "text": "three",
+          "start": 76.16,
+          "end": 76.48
+        },
+        {
+          "text": "times",
+          "start": 76.52,
+          "end": 76.8
+        },
+        {
+          "text": "zyada",
+          "start": 76.88,
+          "end": 77.2
+        },
+        {
+          "text": "usage",
+          "start": 77.28,
+          "end": 77.6
+        },
+        {
+          "text": "milega.",
+          "start": 77.64,
+          "end": 78.4
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Plus, Pro aur Business users",
+          "start": 73.08,
+          "end": 75.12
+        },
+        {
+          "text": "ko pehle se three times",
+          "start": 75.2,
+          "end": 76.8
+        },
+        {
+          "text": "zyada usage milega.",
+          "start": 76.88,
+          "end": 78.4
+        }
+      ]
+    },
+    {
+      "text": "Toh yaad rakho,",
+      "sceneType": "recap",
+      "props": {
+        "act": 3,
+        "title": "YAAD RAKHO",
+        "items": [],
+        "sunburst": true
+      },
+      "start": 78.427,
+      "end": 79.56,
+      "words": [
+        {
+          "text": "Toh",
+          "start": 78.427,
+          "end": 78.48
+        },
+        {
+          "text": "yaad",
+          "start": 78.56,
+          "end": 78.8
+        },
+        {
+          "text": "rakho,",
+          "start": 78.88,
+          "end": 79.52
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Toh yaad rakho,",
+          "start": 78.427,
+          "end": 79.52
+        }
+      ]
+    },
+    {
+      "text": "Persistent mode khud lamba kaam karta hai.",
+      "sceneType": "recap",
+      "props": {
+        "act": 3,
+        "title": "YAAD RAKHO",
+        "items": [
+          {
+            "name": "Persistent",
+            "verb": "khud lamba kaam",
+            "color": "purple"
+          }
+        ]
+      },
+      "start": 79.56,
+      "end": 82.453,
+      "words": [
+        {
+          "text": "Persistent",
+          "start": 79.56,
+          "end": 80.16
+        },
+        {
+          "text": "mode",
+          "start": 80.24,
+          "end": 80.48
+        },
+        {
+          "text": "khud",
+          "start": 80.72,
+          "end": 80.96
+        },
+        {
+          "text": "lamba",
+          "start": 81,
+          "end": 81.28
+        },
+        {
+          "text": "kaam",
+          "start": 81.36,
+          "end": 81.52
+        },
+        {
+          "text": "karta",
+          "start": 81.6,
+          "end": 81.88
+        },
+        {
+          "text": "hai.",
+          "start": 81.92,
+          "end": 82.4
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Persistent mode khud lamba kaam",
+          "start": 79.56,
+          "end": 81.52
+        },
+        {
+          "text": "karta hai.",
+          "start": 81.6,
+          "end": 82.4
+        }
+      ]
+    },
+    {
+      "text": "Aur Astra awaaz aur video seedha samajhta hai.",
+      "sceneType": "recap",
+      "props": {
+        "act": 3,
+        "title": "YAAD RAKHO",
+        "items": [
+          {
+            "name": "Persistent",
+            "verb": "khud lamba kaam",
+            "color": "purple"
+          },
+          {
+            "name": "Audio + video",
+            "verb": "seedha samajhta hai",
+            "color": "green"
+          }
+        ]
+      },
+      "start": 82.453,
+      "end": 86.4,
+      "words": [
+        {
+          "text": "Aur",
+          "start": 82.453,
+          "end": 82.56
+        },
+        {
+          "text": "Astra",
+          "start": 82.64,
+          "end": 83.12
+        },
+        {
+          "text": "awaaz",
+          "start": 83.44,
+          "end": 84
+        },
+        {
+          "text": "aur",
+          "start": 84.08,
+          "end": 84.16
+        },
+        {
+          "text": "video",
+          "start": 84.32,
+          "end": 84.72
+        },
+        {
+          "text": "seedha",
+          "start": 84.88,
+          "end": 85.2
+        },
+        {
+          "text": "samajhta",
+          "start": 85.28,
+          "end": 85.76
+        },
+        {
+          "text": "hai.",
+          "start": 85.8,
+          "end": 86.32
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Aur Astra awaaz aur video",
+          "start": 82.453,
+          "end": 84.72
+        },
+        {
+          "text": "seedha samajhta hai.",
+          "start": 84.88,
+          "end": 86.32
+        }
+      ]
+    },
+    {
+      "text": "Ye ChatGPT, Codex aur API mein roll out ho raha hai.",
+      "sceneType": "phone",
+      "props": {
+        "act": 3,
+        "title": "KAHAN MILEGA?",
+        "app": "ChatGPT",
+        "line": "GPT-6.3 Astra",
+        "button": "Try it"
+      },
+      "start": 86.4,
+      "end": 90.613,
+      "words": [
+        {
+          "text": "Ye",
+          "start": 86.4,
+          "end": 86.48
+        },
+        {
+          "text": "ChatGPT,",
+          "start": 86.56,
+          "end": 87.6
+        },
+        {
+          "text": "Codex",
+          "start": 87.72,
+          "end": 88.16
+        },
+        {
+          "text": "aur",
+          "start": 88.24,
+          "end": 88.4
+        },
+        {
+          "text": "API",
+          "start": 88.48,
+          "end": 88.88
+        },
+        {
+          "text": "mein",
+          "start": 88.96,
+          "end": 89.12
+        },
+        {
+          "text": "roll",
+          "start": 89.2,
+          "end": 89.36
+        },
+        {
+          "text": "out",
+          "start": 89.44,
+          "end": 89.52
+        },
+        {
+          "text": "ho",
+          "start": 89.6,
+          "end": 89.68
+        },
+        {
+          "text": "raha",
+          "start": 89.72,
+          "end": 89.92
+        },
+        {
+          "text": "hai.",
+          "start": 90,
+          "end": 90.56
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Ye ChatGPT,",
+          "start": 86.4,
+          "end": 87.6
+        },
+        {
+          "text": "Codex aur API mein roll",
+          "start": 87.72,
+          "end": 89.36
+        },
+        {
+          "text": "out ho raha hai.",
+          "start": 89.44,
+          "end": 90.56
+        }
+      ]
+    },
+    {
+      "text": "Tumhe kya chahiye, persistent mode ya video samajhna?",
+      "sceneType": "specialists",
+      "props": {
+        "act": 3,
+        "title": "KAUNSA CHAHIYE?",
+        "cards": [
+          {
+            "name": "Persistent mode",
+            "who": "a",
+            "color": "purple"
+          },
+          {
+            "name": "Audio + video",
+            "who": "b",
+            "color": "green"
+          }
+        ]
+      },
+      "start": 90.613,
+      "end": 94.32,
+      "words": [
+        {
+          "text": "Tumhe",
+          "start": 90.613,
+          "end": 90.8
+        },
+        {
+          "text": "kya",
+          "start": 90.88,
+          "end": 90.96
+        },
+        {
+          "text": "chahiye,",
+          "start": 91.04,
+          "end": 91.68
+        },
+        {
+          "text": "persistent",
+          "start": 92,
+          "end": 92.32
+        },
+        {
+          "text": "mode",
+          "start": 92.4,
+          "end": 92.72
+        },
+        {
+          "text": "ya",
+          "start": 92.8,
+          "end": 92.88
+        },
+        {
+          "text": "video",
+          "start": 92.96,
+          "end": 93.28
+        },
+        {
+          "text": "samajhna?",
+          "start": 93.36,
+          "end": 94.16
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Tumhe kya chahiye,",
+          "start": 90.613,
+          "end": 91.68
+        },
+        {
+          "text": "persistent mode ya video samajhna?",
+          "start": 92,
+          "end": 94.16
+        }
+      ]
+    },
+    {
+      "text": "Comment mein batao, aur aise explainers ke liye follow karo.",
+      "sceneType": "title",
+      "props": {
+        "act": 3,
+        "title": "FOLLOW KARO",
+        "chips": [
+          "Comment",
+          "Follow"
+        ]
+      },
+      "start": 94.32,
+      "end": 97.8,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 94.32,
+          "end": 94.48
+        },
+        {
+          "text": "mein",
+          "start": 94.56,
+          "end": 94.64
+        },
+        {
+          "text": "batao,",
+          "start": 94.68,
+          "end": 95.28
+        },
+        {
+          "text": "aur",
+          "start": 95.4,
+          "end": 95.52
+        },
+        {
+          "text": "aise",
+          "start": 95.6,
+          "end": 95.84
+        },
+        {
+          "text": "explainers",
+          "start": 96,
+          "end": 96.48
+        },
+        {
+          "text": "ke",
+          "start": 96.52,
+          "end": 96.56
+        },
+        {
+          "text": "liye",
+          "start": 96.64,
+          "end": 96.96
+        },
+        {
+          "text": "follow",
+          "start": 97.12,
+          "end": 97.28
+        },
+        {
+          "text": "karo.",
+          "start": 97.32,
+          "end": 97.84
+        }
+      ],
+      "chunks": [
+        {
+          "text": "Comment mein batao,",
+          "start": 94.32,
+          "end": 95.28
+        },
+        {
+          "text": "aur aise explainers ke liye",
+          "start": 95.4,
+          "end": 96.96
+        },
+        {
+          "text": "follow karo.",
+          "start": 97.12,
+          "end": 97.84
+        }
+      ]
+    }
+  ]
+}

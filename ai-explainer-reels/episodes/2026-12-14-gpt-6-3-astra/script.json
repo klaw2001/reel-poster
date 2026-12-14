@@ -1,0 +1,403 @@
+{
+  "episode": "2026-12-14-gpt-6-3-astra",
+  "topic": "OpenAI's GPT-6.3 Astra: persistent mode and direct audio and video understanding",
+  "sources": [
+    {
+      "id": "openai-blog",
+      "title": "Introducing GPT-6.3 Astra (OpenAI)",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "id": "openai-dev",
+      "title": "Introducing GPT-6.3 Astra (OpenAI Developer Community announcement, Dec 11 2026)",
+      "url": "https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732"
+    }
+  ],
+  "lines": [
+    {
+      "text": "OpenAI ne naya flagship model launch kiya hai, GPT six point three Astra.",
+      "sceneType": "title",
+      "props": {
+        "act": 1,
+        "title": "NAYA LAUNCH",
+        "chips": [
+          "GPT-6.3 Astra"
+        ],
+        "badge": "OpenAI",
+        "src": "openai-blog"
+      }
+    },
+    {
+      "text": "Ye naya kya hai?",
+      "sceneType": "bubble",
+      "props": {
+        "act": 1,
+        "title": "GPT-6.3 ASTRA",
+        "label": "OPENAI KEHTA HAI",
+        "body": "Sabse mushkil kaam ke liye.",
+        "tag": "YE NAYA KYA HAI?"
+      }
+    },
+    {
+      "text": "Socho tum AI se apni website banwa rahe ho.",
+      "sceneType": "character",
+      "props": {
+        "act": 1,
+        "title": "TUMHARA PROJECT",
+        "who": "a",
+        "hold": "phone"
+      }
+    },
+    {
+      "text": "Har thodi der mein wapas aake continue dabana padta hai.",
+      "sceneType": "phone",
+      "props": {
+        "act": 1,
+        "title": "BAAR BAAR CHECK",
+        "app": "AI chat",
+        "line": "Aage badhun?",
+        "button": "Continue"
+      }
+    },
+    {
+      "text": "Aur agar bug video mein dikhta hai, toh AI ko samjhana mushkil.",
+      "sceneType": "mcq",
+      "props": {
+        "act": 1,
+        "title": "SAMJHAO KAISE?",
+        "question": "Bug kahan hai?",
+        "options": [
+          "Button",
+          "Scroll",
+          "Sound"
+        ],
+        "checked": -1
+      }
+    },
+    {
+      "text": "Astra two cheezein naya laata hai.",
+      "sceneType": "specialists",
+      "props": {
+        "act": 2,
+        "title": "TWO NAYI CHEEZEIN",
+        "cards": [
+          {
+            "name": "Persistent mode",
+            "who": "a",
+            "color": "purple"
+          },
+          {
+            "name": "Audio + video",
+            "who": "b",
+            "color": "green"
+          }
+        ],
+        "src": "openai-blog"
+      }
+    },
+    {
+      "text": "First, persistent mode.",
+      "sceneType": "title",
+      "props": {
+        "act": 2,
+        "title": "PERSISTENT MODE",
+        "chips": [
+          "Codex",
+          "Responses API"
+        ],
+        "accent": "purple",
+        "src": "openai-dev"
+      }
+    },
+    {
+      "text": "Ye us colleague jaisa hai jo raat bhar kaam karta rehta hai.",
+      "sceneType": "character",
+      "props": {
+        "act": 2,
+        "title": "RAAT BHAR KAAM",
+        "who": "a",
+        "hold": "notepad",
+        "accent": "purple"
+      }
+    },
+    {
+      "text": "OpenAI kehta hai ye ghanton tak, kabhi one day se bhi zyada, khud kaam karta hai.",
+      "sceneType": "stat",
+      "props": {
+        "act": 2,
+        "title": "OPENAI KA DAAWA",
+        "kicker": "OPENAI-REPORTED",
+        "value": "1+ day",
+        "sub": "persistent mode, at times",
+        "source": "OpenAI blog",
+        "src": "openai-blog"
+      }
+    },
+    {
+      "text": "Khud approach try karta hai, test karta hai, aur result sudhaarta hai.",
+      "sceneType": "summary",
+      "props": {
+        "act": 2,
+        "title": "KHUD KAAM",
+        "heading": "PERSISTENT MODE",
+        "items": [
+          "Approach try",
+          "Khud test",
+          "Result sudhaaro"
+        ],
+        "accent": "purple",
+        "src": "openai-dev"
+      }
+    },
+    {
+      "text": "Second, Astra ab awaaz ko text aur images jaise seedha samajhta hai.",
+      "sceneType": "title",
+      "props": {
+        "act": 2,
+        "title": "AUDIO + VIDEO",
+        "chips": [
+          "Sound",
+          "Motion"
+        ],
+        "accent": "green",
+        "src": "openai-blog"
+      }
+    },
+    {
+      "text": "OpenAI ke demo mein, tennis rally ki awaaz aur ball ki movement se,",
+      "sceneType": "bubble",
+      "props": {
+        "act": 2,
+        "title": "OPENAI DEMO",
+        "label": "TENNIS RALLY",
+        "body": "Racket ki awaaz + ball ki movement",
+        "dot": true,
+        "tag": "COMPANY DEMO"
+      }
+    },
+    {
+      "text": "Astra ne ball ka poora raasta three D mein bana diya.",
+      "sceneType": "output",
+      "props": {
+        "act": 2,
+        "title": "BALL KA RAASTA",
+        "rows": [
+          {
+            "label": "INPUT",
+            "value": "Tennis rally video"
+          },
+          {
+            "label": "OUTPUT",
+            "value": "Ball ka 3D path"
+          }
+        ],
+        "accent": "green",
+        "src": "openai-blog"
+      }
+    },
+    {
+      "text": "Ab numbers. OpenAI ki coding table mein Astra sixty seven point three percent,",
+      "sceneType": "bars",
+      "props": {
+        "act": 2,
+        "title": "OPENAI KI TABLE",
+        "heading": "TERMINAL-BENCH 4.1 · OPENAI TABLE",
+        "bars": [
+          {
+            "label": "GPT-6.3 Astra",
+            "value": 67.3,
+            "display": "67.3%",
+            "color": "green"
+          },
+          {
+            "label": "Claude Fable 5.2",
+            "value": 65.8,
+            "display": "65.8%",
+            "color": "purple"
+          },
+          {
+            "label": "Gemini 4 Neon",
+            "value": 61.2,
+            "display": "61.2%",
+            "color": "amber"
+          }
+        ],
+        "foot": "zyada = behtar",
+        "src": "openai-blog"
+      }
+    },
+    {
+      "text": "aur Claude Fable sixty five point eight percent.",
+      "sceneType": "bars",
+      "props": {
+        "act": 2,
+        "title": "CODING TEST",
+        "heading": "TERMINAL-BENCH 4.1 · OPENAI TABLE",
+        "bars": [
+          {
+            "label": "GPT-6.3 Astra",
+            "value": 67.3,
+            "display": "67.3%",
+            "color": "green"
+          },
+          {
+            "label": "Claude Fable 5.2",
+            "value": 65.8,
+            "display": "65.8%",
+            "color": "purple"
+          },
+          {
+            "label": "Gemini 4 Neon",
+            "value": 61.2,
+            "display": "61.2%",
+            "color": "amber"
+          }
+        ],
+        "foot": "zyada = behtar",
+        "src": "openai-blog"
+      }
+    },
+    {
+      "text": "OpenAI kehta hai Astra ka cost per task, Fable ka lagbhag one tenth hai.",
+      "sceneType": "stat",
+      "props": {
+        "act": 2,
+        "title": "KITNA SASTA?",
+        "kicker": "COST PER TASK",
+        "value": "$4.40",
+        "sub": "vs $49.98 for Fable 5.2",
+        "source": "OpenAI blog",
+        "src": "openai-blog"
+      }
+    },
+    {
+      "text": "Par ye numbers OpenAI ne khud diye hain, toh apne kaam pe khud test karo.",
+      "sceneType": "summary",
+      "props": {
+        "act": 2,
+        "title": "KHUD TEST KARO",
+        "heading": "CHECKLIST",
+        "items": [
+          "Apna ek project lo",
+          "Purane model se compare",
+          "Result khud dekho"
+        ]
+      }
+    },
+    {
+      "text": "Plus, Pro aur Business users ko pehle se three times zyada usage milega.",
+      "sceneType": "stat",
+      "props": {
+        "act": 2,
+        "title": "ZYADA USAGE",
+        "kicker": "PLUS · PRO · BUSINESS",
+        "value": "3x",
+        "sub": "vs GPT-6.2 Astra",
+        "source": "OpenAI blog",
+        "accent": "green",
+        "src": "openai-blog"
+      }
+    },
+    {
+      "text": "Toh yaad rakho,",
+      "sceneType": "recap",
+      "props": {
+        "act": 3,
+        "title": "YAAD RAKHO",
+        "items": [],
+        "sunburst": true
+      }
+    },
+    {
+      "text": "Persistent mode khud lamba kaam karta hai.",
+      "sceneType": "recap",
+      "props": {
+        "act": 3,
+        "title": "YAAD RAKHO",
+        "items": [
+          {
+            "name": "Persistent",
+            "verb": "khud lamba kaam",
+            "color": "purple"
+          }
+        ]
+      }
+    },
+    {
+      "text": "Aur Astra awaaz aur video seedha samajhta hai.",
+      "sceneType": "recap",
+      "props": {
+        "act": 3,
+        "title": "YAAD RAKHO",
+        "items": [
+          {
+            "name": "Persistent",
+            "verb": "khud lamba kaam",
+            "color": "purple"
+          },
+          {
+            "name": "Audio + video",
+            "verb": "seedha samajhta hai",
+            "color": "green"
+          }
+        ]
+      }
+    },
+    {
+      "text": "Ye ChatGPT, Codex aur API mein roll out ho raha hai.",
+      "sceneType": "phone",
+      "props": {
+        "act": 3,
+        "title": "KAHAN MILEGA?",
+        "app": "ChatGPT",
+        "line": "GPT-6.3 Astra",
+        "button": "Try it"
+      }
+    },
+    {
+      "text": "Tumhe kya chahiye, persistent mode ya video samajhna?",
+      "sceneType": "specialists",
+      "props": {
+        "act": 3,
+        "title": "KAUNSA CHAHIYE?",
+        "cards": [
+          {
+            "name": "Persistent mode",
+            "who": "a",
+            "color": "purple"
+          },
+          {
+            "name": "Audio + video",
+            "who": "b",
+            "color": "green"
+          }
+        ]
+      }
+    },
+    {
+      "text": "Comment mein batao, aur aise explainers ke liye follow karo.",
+      "sceneType": "title",
+      "props": {
+        "act": 3,
+        "title": "FOLLOW KARO",
+        "chips": [
+          "Comment",
+          "Follow"
+        ]
+      }
+    }
+  ],
+  "caption": {
+    "hook": "OpenAI just launched GPT-6.3 Astra. It can work on its own for hours and understand sound and video directly.",
+    "body": "OpenAI says the new persistent mode, in Codex and the Responses API, lets Astra work independently for hours, sometimes for more than a day, trying approaches and testing its own results.\n\nAstra now takes in sound directly, the way it reads text and images. In OpenAI's demo it rebuilt a tennis ball's path in 3D from the sound of the racket hits and the ball's motion.\n\nOn OpenAI's own Terminal-Bench 4.1 table, Astra scores 67.3% against 65.8% for Claude Fable 5.2 and 61.2% for Gemini 4 Neon. These are OpenAI's numbers, so test it on your own work.\n\nIt is rolling out in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users, and in the API.",
+    "cta": "Comment PERSISTENT or VIDEO to tell me which one you would use.",
+    "source": "OpenAI's announcement of GPT-6.3 Astra, December 11, 2026.",
+    "hashtags": [
+      "#AI",
+      "#OpenAI",
+      "#ChatGPT",
+      "#GPT6",
+      "#TechExplained"
+    ]
+  }
+}
